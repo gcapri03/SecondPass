@@ -497,3 +497,13 @@ footer.site .legal-links { display: flex; gap: 20px; flex-wrap: wrap; }
 @media (max-width: 560px) {
   .tile-ts { min-height: 0; }
 }
+
+/* DoomSquirrel tile: keep the icon clear of the text at every width */
+.tile-doom { container-type: inline-size; }
+@container (min-width: 620px) {
+  .tile-doom .body { padding-right: 230px; }
+}
+@container (max-width: 619px) {
+  .tile-doom .app-icon { width: 150px; height: 150px; right: -18px; top: 22px; border-radius: 32px; }
+  .tile-doom .body { margin-top: 130px; }
+}
