@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ten Sardines | Second Pass</title>
+<meta name="description" content="Ten Sardines: ten quick puzzles a day. Words, memory, focus and logic. Free on iPhone and iPad.">
+<meta property="og:title" content="Ten Sardines | Ten little puzzles. One tin a day.">
+<meta property="og:description" content="Ten quick puzzles a day: words, memory, focus and logic. Solve all ten for a full tin.">
+<!-- Lets Safari on iPhone show Apple's own install banner on this page -->
+<meta name="apple-itunes-app" content="app-id=6840822483">
+<meta name="theme-color" content="#121212">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=3">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=3">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
+<link rel="canonical" href="tensardines.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Manrope:wght@400;600;700&family=Alfa+Slab+One&family=Lobster&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Ten Sardines","operatingSystem":"iOS 16.4 or later","applicationCategory":"GameApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Second Pass LLC","url":"https://secondpass.me/"},"url":"https://secondpass.me/tensardines.html","installUrl":"https://apps.apple.com/app/id6840822483"}
+</script>
+<style>
+/* VOICE: the studio frame, with Ten Sardines' own warm paper world inside it
+   IDEA: the app page is the tin's label: name, what's inside, how to get it
+   PICTURE: the open tin, ten sardines sliding in
+   COLOUR and TYPE: paper #F7F4EE, ink #121212, gold, deep coral for text; Alfa Slab One + Lobster for the name, Inter for reading
+   LAYOUT: label hero with store badges first, then how a day works, the ten games, prints, free-to-play terms, help */
+:root{--sp-pink:#FF4FA3;--bg:#121212;--tile:#1E1E1E;--line:#2C2C2C;--text:#F4EFE6;--text-3:#A8A399;--cream:#F4EFE6;
+--paper:#F7F4EE;--card:#FFFFFF;--ink:#121212;--soft:#3A3631;--mute:#655F56;--rule:#E2DCD1;--coral:#B53B27;--gold:#C9A24A;--goldText:#7F621C;
+--radius:28px;--max:1320px;--margin:clamp(20px,5vw,56px)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 "Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.08;text-wrap:balance}
+p{margin:0;max-width:64ch}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--sp-pink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header.site{max-width:var(--max);margin:0 auto;padding:26px var(--margin);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.wordmark{font-family:"Syne",sans-serif;font-weight:800;font-size:1.35rem;letter-spacing:-0.02em;color:#FFF;text-decoration:none;display:flex;align-items:center;gap:10px}
+.wordmark svg{width:30px;height:30px;overflow:visible}
+nav.site-nav{display:flex;flex-wrap:wrap;align-items:center;gap:26px}
+nav.site-nav a{font-size:.95rem;font-weight:600;text-decoration:none;padding:10px 0}
+nav.site-nav a:hover{color:var(--sp-pink)}
+nav.site-nav a.nav-cta{color:var(--bg);background:var(--cream);border-radius:999px;padding:11px 20px}
+nav.site-nav a.nav-cta:hover{background:var(--sp-pink)}
+</style>
+<header class="site">
+  <a class="wordmark" href="index.html"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 30 L88 30" fill="none" stroke="#FF4FA3" stroke-width="11" stroke-linecap="round"/><path d="M25 82 L50 54 L75 82" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Second Pass</span></a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="index.html#apps">Apps</a>
+    <a href="about.html">About</a>
+    <a class="nav-cta" href="#get" aria-current="page">Get Ten Sardines</a>
+  </nav>
+</header>
+
+<style>
+main{max-width:var(--max);margin:0 auto;padding:0 var(--margin);display:flex;flex-direction:column;gap:16px}
+.tile{border-radius:var(--radius);padding:clamp(28px,4.5vw,64px);background:var(--paper);color:var(--ink)}
+.label{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center}
+.name{display:flex;align-items:baseline;gap:12px;margin-bottom:18px}
+.name .ten{font-family:"Alfa Slab One",Georgia,serif;font-size:1.5rem;letter-spacing:.04em;color:var(--coral)}
+.name .sar{font-family:"Lobster",Georgia,cursive;font-size:clamp(2.6rem,4.6vw,3.6rem);line-height:1}
+.label h1{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;font-size:clamp(2rem,4vw,3.25rem);line-height:1.05;color:var(--ink);margin-bottom:20px}
+.label .lede{font-family:"Inter",sans-serif;font-size:1.08rem;color:var(--soft);margin-bottom:28px}
+.stores{display:flex;flex-wrap:wrap;gap:12px;scroll-margin-top:24px}
+.store{display:inline-flex;flex-direction:column;justify-content:center;min-height:56px;padding:8px 22px;border-radius:12px;text-decoration:none;line-height:1.15}
+.store small{font-size:.75rem;font-weight:600}
+.store b{font-family:"Inter",sans-serif;font-size:1.15rem;font-weight:600}
+.store.apple{background:var(--ink);color:#FFF}
+.store.apple:hover{background:var(--coral)}
+.store.apple:focus-visible{outline-color:var(--ink)}
+.store.soon{border:2px dashed #8A8378;color:var(--mute)}
+.facts{margin-top:18px;font-family:"Inter",sans-serif;font-size:.92rem;color:var(--mute)}
+.tin{width:100%;max-width:520px;height:auto;justify-self:center;display:block}
+.tin .fish{animation:slide .55s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(.3s + var(--i) * .09s)}
+@keyframes slide{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}
+@media (max-width:820px){.label{grid-template-columns:1fr}.tin{order:-1;max-width:420px}}
+</style>
+<main>
+  <section class="tile label" aria-labelledby="ts-h1">
+    <div>
+      <p class="name" aria-hidden="true"><span class="ten">TEN</span><span class="sar">Sardines</span></p>
+      <h1 id="ts-h1"><span class="sr">Ten Sardines: </span>Ten little puzzles. One tin a day.</h1>
+      <p class="lede">Ten quick puzzles a day: words, memory, focus and logic. Solve one and a sardine slides into your tin. Solve all ten for a full tin, and keep your streak going.</p>
+      <div class="stores" id="get">
+        <a class="store apple" href="https://apps.apple.com/app/id6840822483"><small>Download on the</small><b>App Store</b></a>
+        <!-- When Android ships: make this an <a> to the Play listing and drop "soon" -->
+        <span class="store soon" role="note"><small>Coming soon to</small><b>Google Play</b></span>
+      </div>
+      <p class="facts">Free with ads · One optional purchase · iPhone and iPad · iOS 16.4 or later · Ages 4+</p>
+    </div>
+    <svg class="tin" viewBox="0 0 360 262" role="img" aria-label="An open sardine tin, with ten sardines packed head to tail">
+      <defs>
+        <symbol id="f" viewBox="0 0 262 16">
+          <path d="M6 8C6 2.5 13 1.5 28 1.5L230 3.5 258 .5 250 8 258 15.5 230 12.5 28 14.5C13 14.5 6 13.5 6 8Z" fill="#A9B9C9"/>
+          <path d="M12 5.5C18 2.5 38 2.5 60 2.5L229 4.5 229 7.5 11 7Z" fill="#3D566E"/>
+          <path d="M14 11.5L226 10.8" stroke="#E8EEF4" stroke-width="1.2"/>
+          <circle cx="18" cy="6.6" r="1.7" fill="#16243A"/>
+        </symbol>
+      </defs>
+      <rect x="14" y="36" width="320" height="220" rx="24" fill="#000" opacity=".12"/>
+      <rect x="6" y="28" width="320" height="220" rx="24" fill="#C9A86A"/>
+      <rect x="9" y="31" width="314" height="214" rx="21" fill="none" stroke="#E9D29A" stroke-width="2" opacity=".7"/>
+      <rect x="22" y="44" width="272" height="188" rx="12" fill="#5B3E1F"/>
+      <g class="fish" style="--i:0"><use href="#f" x="27" y="47" width="262" height="16"/></g>
+      <g class="fish" style="--i:1"><use href="#f" x="-289" y="65.5" width="262" height="16" transform="scale(-1 1)"/></g>
+      <g class="fish" style="--i:2"><use href="#f" x="27" y="84" width="262" height="16"/></g>
+      <g class="fish" style="--i:3"><use href="#f" x="-289" y="102.5" width="262" height="16" transform="scale(-1 1)"/></g>
+      <g class="fish" style="--i:4"><use href="#f" x="27" y="121" width="262" height="16"/></g>
+      <g class="fish" style="--i:5"><use href="#f" x="-289" y="139.5" width="262" height="16" transform="scale(-1 1)"/></g>
+      <g class="fish" style="--i:6"><use href="#f" x="27" y="158" width="262" height="16"/></g>
+      <g class="fish" style="--i:7"><use href="#f" x="-289" y="176.5" width="262" height="16" transform="scale(-1 1)"/></g>
+      <g class="fish" style="--i:8"><use href="#f" x="27" y="195" width="262" height="16"/></g>
+      <g class="fish" style="--i:9"><use href="#f" x="-289" y="213.5" width="262" height="16" transform="scale(-1 1)"/></g>
+      <rect x="300" y="30" width="16" height="216" rx="8" fill="#E9D29A" stroke="#B58E45" stroke-width="2"/>
+      <rect x="305" y="38" width="4" height="200" rx="2" fill="#FFF6DC" opacity=".8"/>
+      <path d="M308 30V20" stroke="#B58E45" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="308" cy="12" r="9" fill="none" stroke="#C9A24A" stroke-width="5"/>
+    </svg>
+  </section>
+
+<style>
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sec-h{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;font-size:clamp(1.6rem,2.8vw,2.2rem);color:var(--ink);margin-bottom:24px}
+.day{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px}
+.day h3{font-family:"Inter",sans-serif;font-weight:600;font-size:1.15rem;margin-bottom:6px;color:var(--ink)}
+.day p{font-family:"Inter",sans-serif;font-size:.98rem;color:var(--soft)}
+.count{display:flex;gap:4px;margin-bottom:14px}
+.count i{width:22px;height:8px;border-radius:4px;background:#DAD3C6}
+.count i.on{background:#3D566E}
+</style>
+  <section class="tile" aria-labelledby="day-h">
+    <h2 class="sec-h" id="day-h">How a day in the tin works</h2>
+    <div class="day">
+      <div>
+        <div class="count" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <h3>Solve a puzzle</h3>
+        <p>A sardine slides into your tin. Each of the ten games has a new puzzle every day.</p>
+      </div>
+      <div>
+        <div class="count" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+        <h3>Solve all ten</h3>
+        <p>The lid closes on a full tin, and your streak grows by a day.</p>
+      </div>
+      <div>
+        <div class="count" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <h3>Next morning</h3>
+        <p>A fork clears the tin and a fresh day begins. 1,000 levels per game wait for you between tins.</p>
+      </div>
+    </div>
+  </section>
+
+<style>
+.games{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
+.games li{background:var(--card);border-radius:16px;padding:18px;box-shadow:0 0 0 1px var(--rule);display:flex;gap:14px;align-items:flex-start}
+.games .chip{flex:none;width:40px;height:40px;border-radius:10px;background:var(--c)}
+.games h3{font-family:"Inter",sans-serif;font-weight:600;font-size:1.02rem;color:var(--ink);margin-bottom:4px}
+.games p{font-family:"Inter",sans-serif;font-size:.92rem;line-height:1.5;color:var(--soft)}
+</style>
+  <section class="tile" aria-labelledby="games-h">
+    <h2 class="sec-h" id="games-h">The ten games</h2>
+    <ul class="games">
+      <li><span class="chip" style="--c:#8CB8C9" aria-hidden="true"></span><div><h3>Odd Fish Out</h3><p>Tap the one fish swimming a different way from the rest, before the school swims off.</p></div></li>
+      <li><span class="chip" style="--c:#E6B85C" aria-hidden="true"></span><div><h3>Lighthouse Watch</h3><p>Flash the light for red sails, and only red sails.</p></div></li>
+      <li><span class="chip" style="--c:#A7C29A" aria-hidden="true"></span><div><h3>Echo Garden</h3><p>Listen to the flowers, then play the melody back.</p></div></li>
+      <li><span class="chip" style="--c:#E89B7B" aria-hidden="true"></span><div><h3>Snap Match</h3><p>Same or different? Shape, color and number. Decide fast.</p></div></li>
+      <li><span class="chip" style="--c:#9AA8D8" aria-hidden="true"></span><div><h3>Rule Flip</h3><p>Sort cards by a secret rule, and notice when it changes.</p></div></li>
+      <li><span class="chip" style="--c:#D98C9F" aria-hidden="true"></span><div><h3>Don't Pop the Red</h3><p>Pop every balloon except the red ones. Let those float away.</p></div></li>
+      <li><span class="chip" style="--c:#C9B28E" aria-hidden="true"></span><div><h3>Memory Mansion</h3><p>Hide treasures around the house, then find them again.</p></div></li>
+      <li><span class="chip" style="--c:#B6A3D6" aria-hidden="true"></span><div><h3>Fold &amp; Fit</h3><p>Turn and flip each piece to fill the gap.</p></div></li>
+      <li><span class="chip" style="--c:#7FB8A4" aria-hidden="true"></span><div><h3>Word Rush</h3><p>Name as many things in a category as you can before time runs out.</p></div></li>
+      <li><span class="chip" style="--c:#D9A066" aria-hidden="true"></span><div><h3>Tower Shift</h3><p>Move the rings to the goal peg in as few moves as you can.</p></div></li>
+    </ul>
+  </section>
+
+<style>
+.duo{display:flex;flex-wrap:wrap;gap:16px}
+.duo .tile{flex:1 1 380px}
+.duo p,.duo li{font-family:"Inter",sans-serif;font-size:1rem;color:var(--soft)}
+.duo ul{margin:0;padding-left:1.1em}
+.duo li{margin:6px 0}
+.night{background:#0E1B2A;color:#F4EFE6}
+.night .sec-h{color:#F4EFE6}
+.night p{color:#D9D3C7}
+.night .gold{color:#E9D29A}
+.pieces{display:flex;gap:8px;margin-bottom:18px}
+.pieces svg{width:34px;height:34px}
+</style>
+  <div class="duo">
+    <section class="tile night" aria-labelledby="prints-h">
+      <div class="pieces" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M4 4h6a2 2 0 1 1 4 0h6v6a2 2 0 1 0 0 4v6H4z" fill="#E9D29A"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M4 4h6a2 2 0 1 1 4 0h6v6a2 2 0 1 0 0 4v6H4z" fill="#E9D29A"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M4 4h6a2 2 0 1 1 4 0h6v6a2 2 0 1 0 0 4v6H4z" fill="none" stroke="#E9D29A" stroke-width="1.5"/></svg>
+      </div>
+      <h2 class="sec-h" id="prints-h">Collect prints</h2>
+      <p>Each level earns up to <span class="gold">3 puzzle pieces</span>. Pieces build illustrated prints: seaside nights, vintage tin labels, cities, woodblocks and more, <span class="gold">30 in all</span>.</p>
+    </section>
+    <section class="tile" aria-labelledby="way-h">
+      <h2 class="sec-h" id="way-h">Play your way</h2>
+      <ul>
+        <li>Rounds take about a minute or two</li>
+        <li>Levels get harder as you go, with a new twist each chapter</li>
+        <li>Progress syncs with iCloud across your iPhone and iPad</li>
+        <li>No account or sign-in</li>
+        <li>Turn sound and haptics on or off in Settings</li>
+      </ul>
+    </section>
+  </div>
+
+<style>
+.terms{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.terms p{font-family:"Inter",sans-serif;color:var(--soft);margin-bottom:12px}
+.help{background:var(--card);border-radius:16px;box-shadow:0 0 0 1px var(--rule);padding:24px}
+.help h3{font-family:"Inter",sans-serif;font-weight:600;font-size:1.1rem;margin-bottom:12px;color:var(--ink)}
+.help ul{list-style:none;margin:0;padding:0}
+.help li{border-top:1px solid var(--rule)}
+.help li:first-child{border-top:0}
+.help a{display:flex;justify-content:space-between;align-items:center;min-height:48px;font-family:"Inter",sans-serif;font-weight:500;color:var(--ink);text-decoration:none}
+.help a:hover{color:var(--coral)}
+.help a:focus-visible{outline-color:var(--ink)}
+.help .addr{font-family:"Inter",sans-serif;font-size:.9rem;color:var(--mute);margin-top:10px}
+@media (max-width:760px){.terms{grid-template-columns:1fr}}
+</style>
+  <section class="tile terms" aria-labelledby="free-h">
+    <div>
+      <h2 class="sec-h" id="free-h">Free to play</h2>
+      <p>All 10,000 levels can be earned for free. Ads appear between some rounds, and you can choose to watch an ad for a power-up.</p>
+      <p>One optional purchase, <strong>Ad-Free + Skip Ahead</strong>, removes the ads between rounds and opens every chapter right away.</p>
+    </div>
+    <div class="help">
+      <h3>Help and details</h3>
+      <ul>
+        <li><a href="tensardines-support.html">Support <span aria-hidden="true">→</span></a></li>
+        <li><a href="tensardines-privacy.html">Privacy <span aria-hidden="true">→</span></a></li>
+        <li><a href="mailto:hello@secondpass.me">Email us <span aria-hidden="true">→</span></a></li>
+      </ul>
+      <p class="addr">hello@secondpass.me</p>
+    </div>
+  </section>
+
+<style>
+.more{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;background:var(--tile);color:var(--text)}
+.more p{color:var(--text)}
+.more a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--cream);color:var(--ink);font-family:"Syne",sans-serif;font-weight:700;text-decoration:none}
+.more a:hover{background:var(--sp-pink)}
+footer.site{max-width:var(--max);margin:40px auto 0;padding:32px var(--margin) 48px;color:var(--text-3);font-size:.92rem;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer.site a{color:var(--text-3);text-decoration-color:transparent;padding:4px 0;display:inline-block}
+footer.site a:hover{color:var(--sp-pink)}
+footer.site .legal{display:flex;gap:20px;flex-wrap:wrap}
+</style>
+  <section class="tile more" aria-label="More from Second Pass">
+    <p>Ten Sardines is one of the worlds from Second Pass, a small studio in Miami.</p>
+    <a href="index.html#apps">See all our apps</a>
+  </section>
+</main>
+
+<footer class="site">
+  <div>Second Pass LLC · Miami, FL<br><a href="mailto:hello@secondpass.me">hello@secondpass.me</a></div>
+  <div class="legal">
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <a href="terms-of-service.html">Terms of Service</a>
+  </div>
+</footer>
+
+</body>
+</html>

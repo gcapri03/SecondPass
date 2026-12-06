@@ -425,3 +425,75 @@ footer.site .legal-links { display: flex; gap: 20px; flex-wrap: wrap; }
 .tile-404 h1 { font-size: clamp(2.6rem, 6vw, 5.5rem); max-width: 14ch; }
 .nf-links { display: flex; flex-wrap: wrap; gap: 12px; max-width: none; }
 .nf-links .btn { margin-top: 0; }
+
+/* ===========================================================
+   v2.1 (Dec 2026): Ten Sardines launch
+   Ten Sardines tile beside the hero, launch pill, app-page links,
+   range tile in studio pink, How we work spans the full width.
+   =========================================================== */
+
+.tile-hero .eyebrow { margin-bottom: 14px; }
+
+/* launch pill (temporary, remove ~30 days after launch) */
+.new-pill {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: var(--cream); color: #121212;
+  border-radius: 999px; padding: 10px 16px; min-height: 44px;
+  font-weight: 700; font-size: 0.92rem; text-decoration: none;
+}
+.new-pill::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--sp-pink); }
+.new-pill:hover { background: var(--sp-pink); color: #121212; }
+.new-pill:hover::before { background: #121212; }
+
+/* Ten Sardines: the app's own paper, ink, gold and deep coral */
+.tile-ts {
+  flex: 1.25 1 420px; min-height: 480px;
+  background: #F7F4EE; color: #121212; gap: 22px; scroll-margin-top: 24px;
+}
+.tile-ts .kicker { font-weight: 700; font-size: 0.85rem; color: #655F56; }
+.tile-ts .kicker b { color: #B53B27; }
+.tile-ts .tin { width: 100%; max-width: 400px; height: auto; align-self: center; display: block; }
+.tile-ts h2 { margin: 0 0 6px; line-height: 1; letter-spacing: 0; }
+.tile-ts .ts-name { display: flex; align-items: baseline; gap: 10px; text-decoration: none; color: #121212; }
+.tile-ts .ts-name:hover .sar { text-decoration: underline; text-decoration-thickness: 2px; }
+.tile-ts .ten { font-family: "Alfa Slab One", Georgia, serif; font-weight: 400; font-size: 1.25rem; color: #B53B27; letter-spacing: 0.04em; }
+.tile-ts .sar { font-family: "Lobster", Georgia, cursive; font-weight: 400; font-size: clamp(2.2rem, 3.4vw, 2.9rem); color: #121212; }
+.tile-ts .tag { font-family: "Alfa Slab One", Georgia, serif; font-size: clamp(1.25rem, 1.9vw, 1.6rem); line-height: 1.15; color: #121212; margin-bottom: 10px; }
+.tile-ts .desc { font-size: 1rem; color: #3A3631; max-width: 420px; margin-bottom: 22px; }
+.tile-ts .play {
+  display: inline-flex; align-items: center; min-height: 48px;
+  background: #121212; color: #FFFFFF; border-radius: 12px; padding: 0 22px;
+  font-weight: 700; text-decoration: none;
+}
+.tile-ts .play:hover { background: #B53B27; color: #FFFFFF; }
+.tile-ts .small-links { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 18px; font-size: 0.9rem; font-weight: 700; }
+.tile-ts .small-links a { color: #121212; text-decoration-color: #121212; padding: 6px 0; }
+.tile-ts .small-links a:hover { color: #B53B27; }
+.tile-ts a:focus-visible { outline-color: #121212; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .tile-ts .tin .fish { animation: ts-slide 0.55s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(0.25s + var(--i) * 0.09s); }
+  @keyframes ts-slide { from { opacity: 0; transform: translateX(-18px); } to { opacity: 1; transform: none; } }
+}
+
+/* DoomSquirrel moves to row two */
+.tile-doom { min-height: 400px; }
+.tile-doom .kicker { position: relative; }
+.tile-doom .app-icon { width: 230px; height: 230px; border-radius: 44px; }
+.tile-doom .ds-name { color: #1B1446; text-decoration: none; }
+.tile-doom .ds-name:hover { color: #1B1446; text-decoration: underline; text-decoration-thickness: 3px; }
+.tile-doom .small-links { flex-wrap: wrap; }
+.tile-terevu { min-height: 400px; }
+
+/* row three */
+.tile-next { flex: 1 1 260px; }
+.tile-range { flex: 1 1 260px; background: var(--sp-pink); }
+.tile-range li.muted { color: #4A1430; }
+.tile-notify { flex: 1.4 1 400px; }
+
+/* how we work: full width */
+.tile-rules { flex: 1 1 100%; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+
+@media (max-width: 560px) {
+  .tile-ts { min-height: 0; }
+}
