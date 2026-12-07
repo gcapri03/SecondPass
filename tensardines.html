@@ -159,23 +159,24 @@ main{max-width:var(--max);margin:0 auto;padding:0 var(--margin);display:flex;fle
 <style>
 .games{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
 .games li{background:var(--card);border-radius:16px;padding:18px;box-shadow:0 0 0 1px var(--rule);display:flex;gap:14px;align-items:flex-start}
-.games .chip{flex:none;width:40px;height:40px;border-radius:10px;background:var(--c)}
+.games .chip{flex:none;width:44px;height:44px;border-radius:9px;background:var(--c);display:grid;place-items:center}
+.games .chip svg{width:24px;height:24px;fill:none;stroke:#10151C;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
 .games h3{font-family:"Inter",sans-serif;font-weight:600;font-size:1.02rem;color:var(--ink);margin-bottom:4px}
 .games p{font-family:"Inter",sans-serif;font-size:.92rem;line-height:1.5;color:var(--soft)}
 </style>
   <section class="tile" aria-labelledby="games-h">
     <h2 class="sec-h" id="games-h">The ten games</h2>
     <ul class="games">
-      <li><span class="chip" style="--c:#8CB8C9" aria-hidden="true"></span><div><h3>Odd Fish Out</h3><p>Tap the one fish swimming a different way from the rest, before the school swims off.</p></div></li>
-      <li><span class="chip" style="--c:#E6B85C" aria-hidden="true"></span><div><h3>Lighthouse Watch</h3><p>Flash the light for red sails, and only red sails.</p></div></li>
-      <li><span class="chip" style="--c:#A7C29A" aria-hidden="true"></span><div><h3>Echo Garden</h3><p>Listen to the flowers, then play the melody back.</p></div></li>
-      <li><span class="chip" style="--c:#E89B7B" aria-hidden="true"></span><div><h3>Snap Match</h3><p>Same or different? Shape, color and number. Decide fast.</p></div></li>
-      <li><span class="chip" style="--c:#9AA8D8" aria-hidden="true"></span><div><h3>Rule Flip</h3><p>Sort cards by a secret rule, and notice when it changes.</p></div></li>
-      <li><span class="chip" style="--c:#D98C9F" aria-hidden="true"></span><div><h3>Don't Pop the Red</h3><p>Pop every balloon except the red ones. Let those float away.</p></div></li>
-      <li><span class="chip" style="--c:#C9B28E" aria-hidden="true"></span><div><h3>Memory Mansion</h3><p>Hide treasures around the house, then find them again.</p></div></li>
-      <li><span class="chip" style="--c:#B6A3D6" aria-hidden="true"></span><div><h3>Fold &amp; Fit</h3><p>Turn and flip each piece to fill the gap.</p></div></li>
-      <li><span class="chip" style="--c:#7FB8A4" aria-hidden="true"></span><div><h3>Word Rush</h3><p>Name as many things in a category as you can before time runs out.</p></div></li>
-      <li><span class="chip" style="--c:#D9A066" aria-hidden="true"></span><div><h3>Tower Shift</h3><p>Move the rings to the goal peg in as few moves as you can.</p></div></li>
+      <li><span class="chip" style="--c:#8CB8C9" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12c3-4 8-5 12-3l5-3v12l-5-3c-4 2-9 1-12-3z"/></svg></span><div><h3>Odd Fish Out</h3><p>Tap the one fish swimming a different way from the rest, before the school swims off.</p></div></li>
+      <li><span class="chip" style="--c:#E6B85C" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 21l1.5-11h3L15 21M7 21h10M10 10V6h4v4M5 5l2 1.5M19 5l-2 1.5"/></svg></span><div><h3>Lighthouse Watch</h3><p>Flash the light for red sails, and only red sails.</p></div></li>
+      <li><span class="chip" style="--c:#A7C29A" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg></span><div><h3>Echo Garden</h3><p>Listen to the flowers, then play the melody back.</p></div></li>
+      <li><span class="chip" style="--c:#E89B7B" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="8" height="13" rx="1.5"/><rect x="13" y="6" width="8" height="13" rx="1.5"/></svg></span><div><h3>Snap Match</h3><p>Same or different? Shape, color and number. Decide fast.</p></div></li>
+      <li><span class="chip" style="--c:#9AA8D8" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg></span><div><h3>Rule Flip</h3><p>Sort cards by a secret rule, and notice when it changes.</p></div></li>
+      <li><span class="chip" style="--c:#D98C9F" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a5 5 0 0 1 5 5c0 4-3 7-5 7s-5-3-5-7a5 5 0 0 1 5-5zM12 15v6"/></svg></span><div><h3>Don't Pop the Red</h3><p>Pop every balloon except the red ones. Let those float away.</p></div></li>
+      <li><span class="chip" style="--c:#C9B28E" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 12h10M13 4v16M13 9h8"/></svg></span><div><h3>Memory Mansion</h3><p>Hide treasures around the house, then find them again.</p></div></li>
+      <li><span class="chip" style="--c:#B6A3D6" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h5v11h9v5H5z"/></svg></span><div><h3>Fold &amp; Fit</h3><p>Turn and flip each piece to fill the gap.</p></div></li>
+      <li><span class="chip" style="--c:#7FB8A4" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h10M4 12h16M4 17h8"/></svg></span><div><h3>Word Rush</h3><p>Name as many things in a category as you can before time runs out.</p></div></li>
+      <li><span class="chip" style="--c:#D9A066" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6h6v3H9zM7 11h10v3H7zM5 16h14v3H5z"/></svg></span><div><h3>Tower Shift</h3><p>Move the rings to the goal peg in as few moves as you can.</p></div></li>
     </ul>
   </section>
 
