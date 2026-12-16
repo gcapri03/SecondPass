@@ -395,7 +395,7 @@ footer.site .legal-links { display: flex; gap: 20px; flex-wrap: wrap; }
   border-radius: 999px; font-family: var(--font-display); font-weight: 700; font-size: 0.95rem;
   padding: 0 22px; min-height: 48px; text-decoration: none;
 }
-.contact-btn:hover { background: var(--sp-pink); }
+.contact-btn:hover { background: var(--sp-pink); color: #121212; }
 .contact-btn:focus-visible { outline: 2px solid #FFFFFF; outline-offset: 2px; }
 .form-note { margin: 10px 0 0; font-size: 0.85rem; color: #121212; }
 .form-thanks { margin: 0; font-weight: 700; font-size: 1.1rem; color: #121212; }
