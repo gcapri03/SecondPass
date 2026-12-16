@@ -329,29 +329,6 @@ footer.site .legal-links { display: flex; gap: 20px; flex-wrap: wrap; }
 .tile-terevu .rule-short { width: 64px; height: 2px; background: #1F2A24; }
 .tile-terevu .cta { align-self: flex-start; font-weight: 700; font-size: 1.2rem; border-bottom: 2px solid #1F2A24; padding-bottom: 4px; }
 
-/* the next app, unnamed */
-.tile-next { flex: 1 1 280px; min-height: 380px; background: var(--teal); color: #121212; padding: 36px; }
-.tile-next p { color: #121212; }
-.tile-next:hover { color: #121212; }
-.tile-next .kicker { font-family: var(--font-display); font-weight: 700; font-size: 0.9rem; }
-.tile-next h2 {
-  font-size: clamp(4rem, 6vw, 6rem);
-  line-height: 0.8;
-  letter-spacing: -0.06em;
-  color: #121212;
-  margin: 0;
-}
-
-/* range */
-.tile-range { flex: 1 1 280px; min-height: 380px; background: var(--cream); color: #121212; padding: 36px; }
-.tile-range .kicker { font-family: var(--font-display); font-weight: 700; font-size: 0.9rem; }
-.tile-range ul {
-  list-style: none; margin: 0; padding: 0;
-  font-family: var(--font-display); font-weight: 800;
-  font-size: clamp(1.3rem, 1.65vw, 1.55rem); line-height: 1.2; letter-spacing: -0.02em;
-}
-.tile-range li.muted { color: #6E695F; }
-
 /* how we work */
 .tile-rules {
   flex: 2 1 600px;
@@ -401,7 +378,7 @@ footer.site .legal-links { display: flex; gap: 20px; flex-wrap: wrap; }
 .form-thanks { margin: 0; font-weight: 700; font-size: 1.1rem; color: #121212; }
 
 @media (max-width: 560px) {
-  .tile, .tile-hero, .tile-doom, .tile-terevu, .tile-next, .tile-range { min-height: 0; }
+  .tile, .tile-hero, .tile-doom, .tile-terevu { min-height: 0; }
   .tile-terevu { min-height: 300px; }
   .tile-hero h1 { font-size: 2.7rem; }
   .notify-form input[type=email] { padding: 12px; }
@@ -486,10 +463,6 @@ footer.site .legal-links { display: flex; gap: 20px; flex-wrap: wrap; }
 .tile-terevu { min-height: 400px; }
 
 /* row three */
-.tile-next { flex: 1 1 260px; }
-.tile-range { flex: 1 1 260px; background: var(--sp-pink); }
-.tile-range li.muted { color: #4A1430; }
-.tile-notify { flex: 1.4 1 400px; }
 
 /* how we work: full width */
 .tile-rules { flex: 1 1 100%; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
@@ -513,4 +486,26 @@ footer.site .legal-links { display: flex; gap: 20px; flex-wrap: wrap; }
 .tile-rules p { margin-inline: auto; max-width: 36ch; }
 @media (max-width: 820px) {
   .tile-rules { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Range line in the hero (replaces the New pill) */
+.tile-hero .range-line { margin-top: 14px; font-family: var(--font-display); font-weight: 700; font-size: 1rem; color: var(--sp-pink); }
+
+/* Say hello: full-width row, no dead gap */
+.tile-notify { flex: 1 1 100%; justify-content: flex-start; gap: 16px; }
+.tile-notify .contact-copy { margin-bottom: 16px; }
+@media (min-width: 820px) {
+  .tile-notify { flex-direction: row; align-items: flex-end; justify-content: space-between; gap: 40px; }
+  .tile-notify h2 { font-size: clamp(2.5rem, 5vw, 4rem); }
+  .tile-notify > div { max-width: 460px; }
+}
+
+/* How we work: left-aligned */
+.tile-rules { justify-items: stretch; text-align: left; }
+.tile-rules p { margin-inline: 0; }
+
+/* DoomSquirrel icon sits fully inside the tile */
+.tile-doom .app-icon { right: 32px; }
+@container (max-width: 619px) {
+  .tile-doom .app-icon { right: 24px; }
 }
