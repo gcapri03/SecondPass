@@ -638,3 +638,14 @@ a.aa:hover { color: #121212; } a.aa:hover span { text-decoration: underline; tex
   nav.site-nav a { font-size: 0.875rem; }
   nav.site-nav a.nav-cta { padding: 10px 12px; }
 }
+
+/* Row two: DoomSquirrel leads until Terevu launches.
+   When Terevu is out, delete this block to restore the original split. */
+.tile-doom { flex: 1.75 1 460px; }
+.tile-terevu { flex: 1 1 300px; }
+.tile-terevu h2 { font-size: clamp(3.25rem, 5vw, 4.75rem); }
+@container (min-width: 620px) {
+  .tile-doom .app-icon { width: 248px; height: 248px; top: 50%; right: 48px; margin-top: -124px; border-radius: 52px; }
+  .tile-doom .body { padding-right: 290px; }
+  .tile-doom h2 { font-size: clamp(2.6rem, 3.9vw, 3.5rem); }
+}
