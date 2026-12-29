@@ -509,3 +509,52 @@ footer.site .legal-links { display: flex; gap: 20px; flex-wrap: wrap; }
 @container (max-width: 619px) {
   .tile-doom .app-icon { right: 24px; }
 }
+
+/* ===========================================================
+   v2.2 (Dec 2026): Before I'm Bread
+   The app's own kitchen: tile mint, cream, ink and action green.
+   =========================================================== */
+.tile-bread {
+  --counter: 92px;
+  flex: 1 1 100%; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  align-items: end; gap: clamp(20px, 3vw, 48px); padding-bottom: 0;
+  color: #2B1D05; background-color: #9ED3AE; scroll-margin-top: 24px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='80'%3E%3Cpath d='M0 1H88M0 41H88M22 1V41M66 41V81' stroke='%238AC49C' stroke-width='3' fill='none'/%3E%3C/svg%3E");
+}
+.tile-bread::after {
+  content: ""; position: absolute; inset: auto 0 0; height: var(--counter);
+  background: linear-gradient(#5C9C77 0 2px, #F7F3E8 2px 44px, #2B1D05 44px 48px, #CFC6B0 48px 60px, #2B1D05 60px 63px, #E9E4D4 63px);
+}
+.tile-bread .body { position: relative; z-index: 2; padding-bottom: calc(var(--counter) + 32px); }
+.tile-bread .kicker { display: block; font-weight: 700; font-size: 0.85rem; }
+.tile-bread h2 { margin: 14px 0 16px; line-height: 1; }
+.tile-bread .bb-name { display: block; width: min(100%, 315px); }
+.tile-bread .bb-name svg { display: block; width: 100%; height: auto; overflow: visible; }
+.tile-bread p { color: #2B1D05; }
+.tile-bread .tag { font-family: "Lilita One", sans-serif; font-size: clamp(1.4rem, 2.2vw, 1.9rem); line-height: 1.12; margin-bottom: 10px; }
+.tile-bread .desc { font-size: 1rem; font-weight: 600; max-width: 42ch; margin-bottom: 22px; }
+.tile-bread .play {
+  display: inline-flex; align-items: center; min-height: 50px; padding: 0 22px;
+  background: #1F5A34; color: #FFFFFF; border: 3px solid #2B1D05; border-radius: 18px;
+  box-shadow: 0 5px 0 #2B1D05; font-weight: 700; text-decoration: none;
+}
+.tile-bread .play:hover { color: #FFFFFF; transform: translateY(2px); box-shadow: 0 3px 0 #2B1D05; }
+.tile-bread .small-links { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 18px; font-size: 0.9rem; font-weight: 700; }
+.tile-bread .small-links a { color: #2B1D05; text-decoration-color: #2B1D05; padding: 6px 0; }
+.tile-bread .small-links a:hover { text-decoration-thickness: 3px; }
+.tile-bread a:focus-visible { outline-color: #2B1D05; }
+.tile-bread .scene {
+  position: relative; z-index: 1; align-self: end; display: flex; align-items: flex-end; justify-content: center;
+  padding-bottom: calc(var(--counter) - 34px);
+}
+.tile-bread .scene svg { display: block; height: auto; overflow: visible; position: relative; }
+.tile-bread .scene .nana { width: 37%; margin: 0 -5.5%; }
+.tile-bread .scene .worried { width: 44%; }
+.tile-bread .scene .loaf { width: 28%; margin: 0 0 1% 3%; }
+.tile-bread .scene .mixer { position: absolute; width: 27%; left: -6%; bottom: calc(var(--counter) - 8px); }
+.tile-bread .scene .shelf { position: absolute; width: 19%; right: 1%; bottom: calc(var(--counter) + 46%); }
+@media (max-width: 860px) {
+  .tile-bread { grid-template-columns: minmax(0, 1fr); }
+  .tile-bread .body { padding-bottom: 0; }
+  .tile-bread .scene { width: 100%; max-width: 520px; margin: 0 auto; }
+}

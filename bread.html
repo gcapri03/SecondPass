@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Before I'm Bread | Second Pass</title>
+<meta name="description" content="Your bananas have a deadline. A silly banana reminder for iPhone, iPad and Mac.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Second Pass">
 <meta property="og:title" content="Before I'm Bread | Second Pass">
@@ -11,53 +13,303 @@
 <meta property="og:image" content="https://secondpass.me/images/bread-share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
 <meta property="og:image:alt" content="A nervous banana beside a smug loaf of banana bread, with the words Eat me before I'm bread.">
-<link rel="canonical" href="https://secondpass.me/bread.html">
+<meta name="twitter:card" content="summary_large_image">
+<!-- LAUNCH, step 1 of 2: when the app is live, add this line so Safari on iPhone shows Apple's install banner:
+<meta name="apple-itunes-app" content="app-id=6852608252"> -->
 <meta name="theme-color" content="#121212">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=3">
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=3">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
-<title>Before I'm Bread | Second Pass</title>
-<meta name="description" content="Your bananas have a deadline. A silly banana reminder for iPhone, iPad and Mac.">
+<link rel="canonical" href="https://secondpass.me/bread.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=3">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Manrope:wght@400;600;700&family=Nunito:wght@600;700;800&family=Lilita+One&display=swap" rel="stylesheet">
+<style>
+/* VOICE: deadpan and silly, inside the calm studio frame
+   IDEA: the page is the app's kitchen: bananas on a counter, a loaf waiting its turn
+   PICTURE: the app's own characters, generated from its Swift drawing code (Store graphics/generator/art.js)
+   COLOUR and TYPE: the app's Theme.swift: tile mint, banana yellow, cream, ink, action green; Lilita One for display, Nunito for reading
+   LAYOUT: kitchen hero with store badge, how it works, the ripening day, memorial and whole bunch, the cast, extras, terms and help */
+:root{--sp-pink:#FF4FA3;--bg:#121212;--tile:#1E1E1E;--line:#2C2C2C;--text:#F4EFE6;--text-3:#A8A399;--cream:#F4EFE6;
+--wall:#9ED3AE;--sun:#FFDD4A;--card:#FFF9E0;--ink:#2B1D05;--mute:#5A4416;--green:#1F5A34;--stone:#E9E4D4;
+--radius:28px;--max:1320px;--margin:clamp(20px,5vw,56px)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 "Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.08;text-wrap:balance}
+p{margin:0;max-width:64ch}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:2px solid var(--sp-pink);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
 
+<style>
+header.site{max-width:var(--max);margin:0 auto;padding:26px var(--margin);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.wordmark{font-family:"Syne",sans-serif;font-weight:800;font-size:1.35rem;letter-spacing:-0.02em;color:#FFF;text-decoration:none;display:flex;align-items:center;gap:10px}
+.wordmark svg{width:30px;height:30px;overflow:visible}
+nav.site-nav{display:flex;flex-wrap:wrap;align-items:center;gap:26px}
+nav.site-nav a{font-size:.95rem;font-weight:600;text-decoration:none;padding:10px 0}
+nav.site-nav a:hover{color:var(--sp-pink)}
+nav.site-nav a.nav-cta{color:var(--bg);background:var(--cream);border-radius:999px;padding:11px 20px}
+nav.site-nav a.nav-cta:hover{background:var(--sp-pink)}
+</style>
 <header class="site">
-  <a class="wordmark" href="index.html"><svg class="wordmark-icon" viewBox="0 0 100 100" aria-hidden="true"><path d="M12 30 L88 30" fill="none" stroke="#FF4FA3" stroke-width="11" stroke-linecap="round"/><path d="M25 82 L50 54 L75 82" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Second Pass</span></a>
-  <nav class="site-nav">
+  <a class="wordmark" href="index.html"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 30 L88 30" fill="none" stroke="#FF4FA3" stroke-width="11" stroke-linecap="round"/><path d="M25 82 L50 54 L75 82" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Second Pass</span></a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="index.html#apps">Apps</a>
     <a href="about.html">About</a>
-    <a class="nav-cta" href="index.html#apps">Our apps</a>
+    <a class="nav-cta" href="tensardines.html">Get Ten Sardines</a>
   </nav>
 </header>
 
+<!-- The app's characters, reused below with <use> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="b-logo" viewBox="0 0 342 94" overflow="visible"><g font-family="'Lilita One',sans-serif" font-size="40"><text x="0" y="72" fill="#2B1D05" textLength="181.2">Before I'm</text><g transform="translate(195.2 28) rotate(-3 69.2 30.7)"><path d="M4 28.86C-6 26.86 -5 1 12 -2C30 -6 108.3 -6 126.3 -2C143.3 1 144.3 26.86 134.3 28.86L132.3 56.4Q131.3 61.4 126.3 61.4H12Q7 61.4 6 56.4Z" fill="#A85F22"/><path d="M4 28.86C-6 26.86 -5 1 12 -2C30 -6 108.3 -6 126.3 -2C143.3 1 144.3 26.86 134.3 28.86L132.3 56.4Q131.3 61.4 126.3 61.4H12Q7 61.4 6 56.4Z" fill="none" stroke="#2B1D05" stroke-width="4" stroke-linejoin="round"/><path transform="translate(54.2 -21)" d="M1 10C-3 7 5 3 1 0M15 10C11 7 19 3 15 0M29 10C25 7 33 3 29 0" fill="none" stroke="#2B1D05" stroke-width="3" stroke-linecap="round"/><text x="18" y="45.2" fill="#fff" textLength="102.3">Bread</text></g></g></symbol>
+  <symbol id="b-mixer" viewBox="0 0 100 100" overflow="visible"><path d="M22 84 L80 84 C86 84 88 88 88 92 L14 92 C14 88 17 84 22 84 Z" fill="#7DB892" stroke="#5C9C77" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M64 84 C67 70 66 58 64 48 L82 46 C84 60 84 72 84 84 Z" fill="#7DB892" stroke="#5C9C77" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 58 L58 58 C58 72 52 82 44 82 L34 82 C26 82 20 72 20 58 Z" fill="#B9E2C4" stroke="#5C9C77" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M39 44 L39 56 M34 58 L34 50 M44 58 L44 50 M34 50 L44 50" fill="none" stroke="#5C9C77" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 34 C16 26 22 22 32 22 L74 20 C84 20 90 27 90 35 C90 44 84 50 74 50 L58 48 C50 47 46 46 40 46 L26 45 C19 44 16 40 16 34 Z" fill="#7DB892" stroke="#5C9C77" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 34 L66 33" fill="none" stroke="#5C9C77" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M74 35 C74 30 82 30 82 35 C82 40 74 40 74 35 Z" fill="#B9E2C4" stroke="#5C9C77" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="b-shelf" viewBox="0 0 100 100" overflow="visible"><path d="M4 70 L96 70 L96 76 L4 76 Z" fill="#7DB892" stroke="#5C9C77" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 76 L16 84 L24 76 M84 76 L84 84 L76 76" fill="none" stroke="#5C9C77" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 46 L34 46 L34 70 L12 70 Z" fill="#B9E2C4" stroke="#5C9C77" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 40 L36 40 L36 46 L10 46 Z" fill="#7DB892" stroke="#5C9C77" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M46 58 C46 52 66 52 66 58 L63 70 L49 70 Z" fill="#B9E2C4" stroke="#5C9C77" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M56 54 C50 48 48 40 50 34 C56 38 58 46 56 54 C58 46 62 42 68 40 C68 48 62 54 56 54 Z" fill="#7DB892" stroke="#5C9C77" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M74 54 L90 54 C90 62 87 70 82 70 C77 70 74 62 74 54 Z" fill="#B9E2C4" stroke="#5C9C77" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="b-happy" viewBox="0 0 100 100" overflow="visible"><path d="M50 78 L48 93 L42 94 M60 78 L62 93 L68 94" fill="none" stroke="#2B1D05" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(7 0) "><path d="M41 50 C33 48 29 42 28 35 M69 50 C77 48 81 42 82 35" fill="none" stroke="#2B1D05" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 C83 17 85 22 88 30 C96 58 74 88 34 91 C24 92 15 89 13 84 C12 80 15 77 21 76 C48 71 64 52 66 30 C67 23 69 18 70 12 Z" fill="#FFD53D"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 L84 19 L68.5 21 Z" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M13 84 C12 80 15 77 21 76 L23 90 C18 89 14 87 13 84 Z" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 C83 17 85 22 88 30 C96 58 74 88 34 91 C24 92 15 89 13 84 C12 80 15 77 21 76 C48 71 64 52 66 30 C67 23 69 18 70 12 Z" fill="none" stroke="#2B1D05" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="50" cy="38" rx="3" ry="3" fill="#2B1D05"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="63" cy="38" rx="3" ry="3" fill="#2B1D05"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><path d="M51 45 C52 54 62 54 63 45 Z" fill="#8C2F1B"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><path d="M51 45 C52 54 62 54 63 45 Z" fill="none" stroke="#2B1D05" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g></symbol>
+  <symbol id="b-cool" viewBox="0 0 100 100" overflow="visible"><path d="M50 78 L48 93 L42 94 M60 78 L62 93 L68 94" fill="none" stroke="#2B1D05" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(7 0) "><path d="M41 50 C32 52 32 60 41 61 M69 50 C78 52 78 60 69 61" fill="none" stroke="#2B1D05" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 C83 17 85 22 88 30 C96 58 74 88 34 91 C24 92 15 89 13 84 C12 80 15 77 21 76 C48 71 64 52 66 30 C67 23 69 18 70 12 Z" fill="#FFD53D"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 L84 19 L68.5 21 Z" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M13 84 C12 80 15 77 21 76 L23 90 C18 89 14 87 13 84 Z" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 C83 17 85 22 88 30 C96 58 74 88 34 91 C24 92 15 89 13 84 C12 80 15 77 21 76 C48 71 64 52 66 30 C67 23 69 18 70 12 Z" fill="none" stroke="#2B1D05" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><path d="M43 34 L70 34 L69 40 C68 44 60 44 59 39 L56 38 L54 39 C53 44 45 44 44 40 Z" fill="#2B1D05"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><path d="M46 36.5 L49 36.5 M61 36.5 L64 36.5" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><path d="M52 49 C55 52 61 51 63 47" fill="none" stroke="#2B1D05" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g></symbol>
+  <symbol id="b-wink" viewBox="0 0 100 100" overflow="visible"><path d="M50 78 L48 93 L42 94 M60 78 L62 93 L68 94" fill="none" stroke="#2B1D05" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(7 0) "><path d="M41 50 C33 54 31 60 30 66 M69 50 C77 48 81 42 82 35" fill="none" stroke="#2B1D05" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 C83 17 85 22 88 30 C96 58 74 88 34 91 C24 92 15 89 13 84 C12 80 15 77 21 76 C48 71 64 52 66 30 C67 23 69 18 70 12 Z" fill="#FFD53D"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 L84 19 L68.5 21 Z" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M13 84 C12 80 15 77 21 76 L23 90 C18 89 14 87 13 84 Z" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 C83 17 85 22 88 30 C96 58 74 88 34 91 C24 92 15 89 13 84 C12 80 15 77 21 76 C48 71 64 52 66 30 C67 23 69 18 70 12 Z" fill="none" stroke="#2B1D05" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="50" cy="38" rx="3" ry="3" fill="#2B1D05"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><path d="M60 38 C62 35 65 35 67 38 M51 46 C54 52 61 52 64 45" fill="none" stroke="#2B1D05" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g></symbol>
+  <symbol id="b-sleepy" viewBox="0 0 100 100" overflow="visible"><path d="M50 78 L48 93 L42 94 M60 78 L62 93 L68 94" fill="none" stroke="#2B1D05" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(7 0) "><path d="M41 50 C35 54 33 60 33 66 M69 50 C75 54 77 60 77 66" fill="none" stroke="#2B1D05" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 C83 17 85 22 88 30 C96 58 74 88 34 91 C24 92 15 89 13 84 C12 80 15 77 21 76 C48 71 64 52 66 30 C67 23 69 18 70 12 Z" fill="#FFD53D"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 L84 19 L68.5 21 Z" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M13 84 C12 80 15 77 21 76 L23 90 C18 89 14 87 13 84 Z" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 C83 17 85 22 88 30 C96 58 74 88 34 91 C24 92 15 89 13 84 C12 80 15 77 21 76 C48 71 64 52 66 30 C67 23 69 18 70 12 Z" fill="none" stroke="#2B1D05" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><path d="M47 38 C48 41 52 41 53 38 M60 38 C61 41 65 41 66 38" fill="none" stroke="#2B1D05" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="57" cy="48" rx="3" ry="2.6" fill="#2B1D05"/></g></symbol>
+  <symbol id="b-wow" viewBox="0 0 100 100" overflow="visible"><path d="M50 78 L48 93 L42 94 M60 78 L62 93 L68 94" fill="none" stroke="#2B1D05" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(7 0) "><path d="M41 48 C33 44 31 38 33 32 M69 48 C77 44 79 38 77 32" fill="none" stroke="#2B1D05" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 C83 17 85 22 88 30 C96 58 74 88 34 91 C24 92 15 89 13 84 C12 80 15 77 21 76 C48 71 64 52 66 30 C67 23 69 18 70 12 Z" fill="#FFD53D"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 L84 19 L68.5 21 Z" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M13 84 C12 80 15 77 21 76 L23 90 C18 89 14 87 13 84 Z" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 C83 17 85 22 88 30 C96 58 74 88 34 91 C24 92 15 89 13 84 C12 80 15 77 21 76 C48 71 64 52 66 30 C67 23 69 18 70 12 Z" fill="none" stroke="#2B1D05" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="50" cy="38" rx="5.6" ry="5.6" fill="#2B1D05"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="50" cy="38" rx="3.6" ry="3.6" fill="#fff"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="50" cy="38" rx="1.8" ry="1.8" fill="#2B1D05"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="63" cy="38" rx="5.6" ry="5.6" fill="#2B1D05"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="63" cy="38" rx="3.6" ry="3.6" fill="#fff"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="63" cy="38" rx="1.8" ry="1.8" fill="#2B1D05"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="57" cy="50" rx="4.4" ry="5.2" fill="#2B1D05"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="57" cy="50" rx="2.4" ry="3.2" fill="#8C2F1B"/></g></symbol>
+  <symbol id="b-nervous" viewBox="0 0 100 100" overflow="visible"><path d="M50 78 L48 93 L42 94 M60 78 L62 93 L68 94" fill="none" stroke="#2B1D05" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(7 0) "><path d="M41 52 C36 58 40 62 45 58 M69 52 C74 58 70 62 65 58" fill="none" stroke="#2B1D05" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 C83 17 85 22 88 30 C96 58 74 88 34 91 C24 92 15 89 13 84 C12 80 15 77 21 76 C48 71 64 52 66 30 C67 23 69 18 70 12 Z" fill="#FFD53D"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 L84 19 L68.5 21 Z" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M13 84 C12 80 15 77 21 76 L23 90 C18 89 14 87 13 84 Z" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 C83 17 85 22 88 30 C96 58 74 88 34 91 C24 92 15 89 13 84 C12 80 15 77 21 76 C48 71 64 52 66 30 C67 23 69 18 70 12 Z" fill="none" stroke="#2B1D05" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="50" cy="38" rx="5.4" ry="5.4" fill="#2B1D05"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="50" cy="38" rx="3.6" ry="3.6" fill="#fff"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="51.6" cy="38.4" rx="1.8" ry="1.8" fill="#2B1D05"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="63" cy="38" rx="5.4" ry="5.4" fill="#2B1D05"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="63" cy="38" rx="3.6" ry="3.6" fill="#fff"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="64.6" cy="38.4" rx="1.8" ry="1.8" fill="#2B1D05"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><path d="M50 49 L53 47 L56 50 L59 47 L62 49" fill="none" stroke="#2B1D05" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><path d="M44 22 C48 27 48 32 44 32 C40 32 40 27 44 22 Z" fill="#7CC4F0"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><path d="M44 22 C48 27 48 32 44 32 C40 32 40 27 44 22 Z" fill="none" stroke="#2B1D05" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g></symbol>
+  <symbol id="b-spotty" viewBox="0 0 100 100" overflow="visible"><path d="M50 78 L48 93 L42 94 M60 78 L62 93 L68 94" fill="none" stroke="#2B1D05" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(7 0) "><path d="M41 52 C36 58 40 62 45 58 M69 52 C74 58 70 62 65 58" fill="none" stroke="#2B1D05" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 C83 17 85 22 88 30 C96 58 74 88 34 91 C24 92 15 89 13 84 C12 80 15 77 21 76 C48 71 64 52 66 30 C67 23 69 18 70 12 Z" fill="#EFB02A"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 L84 19 L68.5 21 Z" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M13 84 C12 80 15 77 21 76 L23 90 C18 89 14 87 13 84 Z" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><ellipse cx="84" cy="38" rx="2.4" ry="1.8" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><ellipse cx="56" cy="82" rx="3" ry="2.1" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><ellipse cx="46" cy="77" rx="2" ry="1.4" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 C83 17 85 22 88 30 C96 58 74 88 34 91 C24 92 15 89 13 84 C12 80 15 77 21 76 C48 71 64 52 66 30 C67 23 69 18 70 12 Z" fill="none" stroke="#2B1D05" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="50" cy="38" rx="5.4" ry="5.4" fill="#2B1D05"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="50" cy="38" rx="3.6" ry="3.6" fill="#fff"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="51.6" cy="38.4" rx="1.8" ry="1.8" fill="#2B1D05"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="63" cy="38" rx="5.4" ry="5.4" fill="#2B1D05"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="63" cy="38" rx="3.6" ry="3.6" fill="#fff"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="64.6" cy="38.4" rx="1.8" ry="1.8" fill="#2B1D05"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><path d="M50 49 L53 47 L56 50 L59 47 L62 49" fill="none" stroke="#2B1D05" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><path d="M44 22 C48 27 48 32 44 32 C40 32 40 27 44 22 Z" fill="#7CC4F0"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><path d="M44 22 C48 27 48 32 44 32 C40 32 40 27 44 22 Z" fill="none" stroke="#2B1D05" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g></symbol>
+  <symbol id="b-sad" viewBox="0 0 100 100" overflow="visible"><path d="M50 78 L48 93 L42 94 M60 78 L62 93 L68 94" fill="none" stroke="#2B1D05" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(7 0) "><path d="M41 50 C36 55 35 62 36 68 M69 50 C74 55 75 62 74 68" fill="none" stroke="#2B1D05" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 C83 17 85 22 88 30 C96 58 74 88 34 91 C24 92 15 89 13 84 C12 80 15 77 21 76 C48 71 64 52 66 30 C67 23 69 18 70 12 Z" fill="#EFB02A"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 L84 19 L68.5 21 Z" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M13 84 C12 80 15 77 21 76 L23 90 C18 89 14 87 13 84 Z" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><ellipse cx="84" cy="38" rx="2.4" ry="1.8" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><ellipse cx="56" cy="82" rx="3" ry="2.1" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><ellipse cx="46" cy="77" rx="2" ry="1.4" fill="#6B4A12"/></g><g transform="translate(46.5 45) rotate(-39) scale(0.82 0.82) translate(-50 -50) "><path d="M70 12 L82 9 C83 17 85 22 88 30 C96 58 74 88 34 91 C24 92 15 89 13 84 C12 80 15 77 21 76 C48 71 64 52 66 30 C67 23 69 18 70 12 Z" fill="none" stroke="#2B1D05" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="50" cy="39" rx="3" ry="3" fill="#2B1D05"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><ellipse cx="63" cy="39" rx="3" ry="3" fill="#2B1D05"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><path d="M45 33 L51 31 M62 31 L68 33" fill="none" stroke="#2B1D05" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><path d="M52 52 C53 46 61 46 62 52" fill="none" stroke="#2B1D05" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><path d="M66 43 C70 48 70 53 66 53 C62 53 62 48 66 43 Z" fill="#7CC4F0"/></g><g transform="translate(63.5 41) scale(0.88 0.88) translate(-57 -41) "><path d="M66 43 C70 48 70 53 66 53 C62 53 62 48 66 43 Z" fill="none" stroke="#2B1D05" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g></symbol>
+  <symbol id="b-peel" viewBox="0 0 100 100" overflow="visible"><path d="M40 52 C28 56 14 66 6 82 C4 88 10 92 15 87 C24 78 34 74 44 74 Z" fill="#FFD53D"/><path d="M40 52 C28 56 14 66 6 82 C4 88 10 92 15 87 C24 78 34 74 44 74 Z" fill="none" stroke="#2B1D05" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 52 C74 54 88 64 95 80 C97 87 91 91 86 86 C78 77 66 73 56 74 Z" fill="#FFD53D"/><path d="M60 52 C74 54 88 64 95 80 C97 87 91 91 86 86 C78 77 66 73 56 74 Z" fill="none" stroke="#2B1D05" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 82 C4 88 10 92 15 87 C20 82 25 79 30 77 C22 75 12 76 6 82 Z" fill="#FFE99A"/><path d="M6 82 C4 88 10 92 15 87 C20 82 25 79 30 77 C22 75 12 76 6 82 Z" fill="none" stroke="#2B1D05" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M95 80 C97 87 91 91 86 86 C81 81 76 78 71 76 C79 73 89 74 95 80 Z" fill="#FFE99A"/><path d="M95 80 C97 87 91 91 86 86 C81 81 76 78 71 76 C79 73 89 74 95 80 Z" fill="none" stroke="#2B1D05" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 48 C43 40 47 36 52 30 C55 26 60 22 66 20 L71 27 C66 31 63 35 62 42 C64 54 68 72 66 88 C65 94 58 95 55 90 C53 86 51 84 49 84 C46 84 44 87 42 90 C38 95 32 93 32 87 C32 72 35 58 40 48 Z" fill="#FFD53D"/><path d="M40 48 C43 40 47 36 52 30 C55 26 60 22 66 20 L71 27 C66 31 63 35 62 42 C64 54 68 72 66 88 C65 94 58 95 55 90 C53 86 51 84 49 84 C46 84 44 87 42 90 C38 95 32 93 32 87 C32 72 35 58 40 48 Z" fill="none" stroke="#2B1D05" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M66 20 L71 27 C68 29 66 31 64.5 33 L58.5 25 C61 23 63 21 66 20 Z" fill="#6B4A12"/><path d="M66 20 L71 27 C68 29 66 31 64.5 33 L58.5 25 C61 23 63 21 66 20 Z" fill="none" stroke="#2B1D05" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 58 C43 61.5 47 61.5 48 58 M53 58 C54 61.5 58 61.5 59 58 M45 66 C47 71 54 71 56 66" fill="none" stroke="#2B1D05" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="40" cy="64" rx="2.6" ry="1.7" fill="#E8833A"/><ellipse cx="61" cy="64" rx="2.6" ry="1.7" fill="#E8833A"/></symbol>
+  <symbol id="b-bread" viewBox="0 0 100 100" overflow="visible"><path d="M12 48 C10 32 26 26 50 26 C74 26 90 32 88 48 C88 53 85 56 82 57 L80 82 C80 86 78 88 74 88 L26 88 C22 88 20 86 20 82 L18 57 C15 56 12 53 12 48 Z" fill="#A85F22"/><path d="M18 57 L82 57 L80 82 C80 86 78 88 74 88 L26 88 C22 88 20 86 20 82 Z" fill="#E3AC62"/><ellipse cx="30" cy="42" rx="10" ry="7" fill="#2B1D05"/><ellipse cx="30" cy="42" rx="8" ry="5" fill="#FFE99A"/><ellipse cx="27" cy="42" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="30" cy="42" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="33" cy="42" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="50" cy="38" rx="10" ry="7" fill="#2B1D05"/><ellipse cx="50" cy="38" rx="8" ry="5" fill="#FFE99A"/><ellipse cx="47" cy="38" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="50" cy="38" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="53" cy="38" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="70" cy="42" rx="10" ry="7" fill="#2B1D05"/><ellipse cx="70" cy="42" rx="8" ry="5" fill="#FFE99A"/><ellipse cx="67" cy="42" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="70" cy="42" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="73" cy="42" rx="1" ry="1" fill="#6B4A12"/><path d="M12 48 C10 32 26 26 50 26 C74 26 90 32 88 48 C88 53 85 56 82 57 L80 82 C80 86 78 88 74 88 L26 88 C22 88 20 86 20 82 L18 57 C15 56 12 53 12 48 Z" fill="none" stroke="#2B1D05" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="41" cy="68" rx="2.8" ry="2.8" fill="#2B1D05"/><ellipse cx="59" cy="68" rx="2.8" ry="2.8" fill="#2B1D05"/><path d="M45 73 C47 78 53 78 55 73" fill="none" stroke="#2B1D05" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 19 C34 15 42 11 38 6 M50 19 C46 15 54 11 50 6 M62 19 C58 15 66 11 62 6" fill="none" stroke="#8A6E2A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="b-smug" viewBox="0 0 100 100" overflow="visible"><path d="M12 48 C10 32 26 26 50 26 C74 26 90 32 88 48 C88 53 85 56 82 57 L80 82 C80 86 78 88 74 88 L26 88 C22 88 20 86 20 82 L18 57 C15 56 12 53 12 48 Z" fill="#A85F22"/><path d="M18 57 L82 57 L80 82 C80 86 78 88 74 88 L26 88 C22 88 20 86 20 82 Z" fill="#E3AC62"/><ellipse cx="30" cy="42" rx="10" ry="7" fill="#2B1D05"/><ellipse cx="30" cy="42" rx="8" ry="5" fill="#FFE99A"/><ellipse cx="27" cy="42" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="30" cy="42" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="33" cy="42" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="50" cy="38" rx="10" ry="7" fill="#2B1D05"/><ellipse cx="50" cy="38" rx="8" ry="5" fill="#FFE99A"/><ellipse cx="47" cy="38" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="50" cy="38" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="53" cy="38" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="70" cy="42" rx="10" ry="7" fill="#2B1D05"/><ellipse cx="70" cy="42" rx="8" ry="5" fill="#FFE99A"/><ellipse cx="67" cy="42" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="70" cy="42" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="73" cy="42" rx="1" ry="1" fill="#6B4A12"/><path d="M12 48 C10 32 26 26 50 26 C74 26 90 32 88 48 C88 53 85 56 82 57 L80 82 C80 86 78 88 74 88 L26 88 C22 88 20 86 20 82 L18 57 C15 56 12 53 12 48 Z" fill="none" stroke="#2B1D05" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 66 C36 73 46 73 46 66 Z M54 66 C54 73 64 73 64 66 Z" fill="#2B1D05"/><path d="M35 66 L47 66 M53 66 L65 66 M54 60 L64 58" fill="none" stroke="#2B1D05" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M43 76 C48 80 56 79 59 74" fill="none" stroke="#2B1D05" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(50 30) rotate(-8) scale(0.86 0.86) translate(-50 -30) "><path d="M35 18 C24 18 24 4 36 5 C39 -3 52 -4 55 2 C66 -2 76 10 65 18 L64 30 L36 30 Z" fill="#fff"/></g><g transform="translate(50 30) rotate(-8) scale(0.86 0.86) translate(-50 -30) "><path d="M35 18 C24 18 24 4 36 5 C39 -3 52 -4 55 2 C66 -2 76 10 65 18 L64 30 L36 30 Z" fill="none" stroke="#2B1D05" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(50 30) rotate(-8) scale(0.86 0.86) translate(-50 -30) "><path d="M36 23 C44 26 56 26 64 23 M45 12 L46 18 M56 11 L55 18" fill="none" stroke="#2B1D05" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g></symbol>
+  <symbol id="b-sulky" viewBox="0 0 100 100" overflow="visible"><path d="M12 48 C10 32 26 26 50 26 C74 26 90 32 88 48 C88 53 85 56 82 57 L80 82 C80 86 78 88 74 88 L26 88 C22 88 20 86 20 82 L18 57 C15 56 12 53 12 48 Z" fill="#A85F22"/><path d="M18 57 L82 57 L80 82 C80 86 78 88 74 88 L26 88 C22 88 20 86 20 82 Z" fill="#E3AC62"/><ellipse cx="30" cy="42" rx="10" ry="7" fill="#2B1D05"/><ellipse cx="30" cy="42" rx="8" ry="5" fill="#FFE99A"/><ellipse cx="27" cy="42" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="30" cy="42" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="33" cy="42" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="50" cy="38" rx="10" ry="7" fill="#2B1D05"/><ellipse cx="50" cy="38" rx="8" ry="5" fill="#FFE99A"/><ellipse cx="47" cy="38" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="50" cy="38" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="53" cy="38" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="70" cy="42" rx="10" ry="7" fill="#2B1D05"/><ellipse cx="70" cy="42" rx="8" ry="5" fill="#FFE99A"/><ellipse cx="67" cy="42" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="70" cy="42" rx="1" ry="1" fill="#6B4A12"/><ellipse cx="73" cy="42" rx="1" ry="1" fill="#6B4A12"/><path d="M12 48 C10 32 26 26 50 26 C74 26 90 32 88 48 C88 53 85 56 82 57 L80 82 C80 86 78 88 74 88 L26 88 C22 88 20 86 20 82 L18 57 C15 56 12 53 12 48 Z" fill="none" stroke="#2B1D05" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 68 C36 74 46 74 46 68 Z M54 68 C54 74 64 74 64 68 Z" fill="#2B1D05"/><path d="M35 65 L47 69 M65 65 L53 69" fill="none" stroke="#2B1D05" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M43 81 C46 76 54 76 57 81" fill="none" stroke="#2B1D05" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(50 30) rotate(-8) scale(0.86 0.86) translate(-50 -30) "><path d="M35 18 C24 18 24 4 36 5 C39 -3 52 -4 55 2 C66 -2 76 10 65 18 L64 30 L36 30 Z" fill="#fff"/></g><g transform="translate(50 30) rotate(-8) scale(0.86 0.86) translate(-50 -30) "><path d="M35 18 C24 18 24 4 36 5 C39 -3 52 -4 55 2 C66 -2 76 10 65 18 L64 30 L36 30 Z" fill="none" stroke="#2B1D05" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(50 30) rotate(-8) scale(0.86 0.86) translate(-50 -30) "><path d="M36 23 C44 26 56 26 64 23 M45 12 L46 18 M56 11 L55 18" fill="none" stroke="#2B1D05" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g></symbol>
+</svg>
+
+<style>
+main{max-width:var(--max);margin:0 auto;padding:0 var(--margin);display:flex;flex-direction:column;gap:16px;font-family:"Nunito","Manrope",sans-serif}
+.tile{border-radius:var(--radius);padding:clamp(28px,4.5vw,64px);background:var(--card);color:var(--ink)}
+.wall{background-color:var(--wall);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='80'%3E%3Cpath d='M0 1H88M0 41H88M22 1V41M66 41V81' stroke='%238AC49C' stroke-width='3' fill='none'/%3E%3C/svg%3E")}
+.hero{--counter:104px;position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,3vw,48px);align-items:end;padding-bottom:0}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:var(--counter);background:linear-gradient(#5C9C77 0 2px,#F7F3E8 2px 50px,#2B1D05 50px 54px,#CFC6B0 54px 68px,#2B1D05 68px 71px,#E9E4D4 71px)}
+.hero .copy{position:relative;z-index:2;padding-bottom:calc(var(--counter) + clamp(28px,4vw,52px))}
+.logo{display:block;width:min(100%,290px);height:auto;margin-bottom:26px;overflow:visible}
+.hero h1{font-family:"Lilita One",sans-serif;font-weight:400;font-size:clamp(2.4rem,4.9vw,4.1rem);line-height:1.02;margin-bottom:18px}
+.hero .lede{font-weight:700;font-size:1.12rem;line-height:1.55;margin-bottom:26px;max-width:44ch}
+.stores{display:flex;flex-wrap:wrap;gap:12px;align-items:center;scroll-margin-top:24px}
+.store{display:inline-flex;flex-direction:column;justify-content:center;min-height:58px;padding:8px 24px;border-radius:18px;text-decoration:none;line-height:1.15;border:3px solid var(--ink)}
+.store small{font-size:.8rem;font-weight:700}
+.store b{font-size:1.2rem;font-weight:800}
+.store.apple{background:var(--green);color:#FFF;box-shadow:0 6px 0 var(--ink)}
+.store.apple:hover{transform:translateY(2px);box-shadow:0 4px 0 var(--ink)}
+.store.apple:focus-visible{outline-color:var(--ink)}
+.store.soon{border-style:dashed;background:var(--card)}
+.facts{margin-top:18px;font-weight:700;font-size:.95rem}
+.scene{position:relative;z-index:1;align-self:end;display:flex;justify-content:center;align-items:flex-end;padding-bottom:calc(var(--counter) - 40px);min-height:480px}
+.scene>svg,.actor svg{display:block;overflow:visible}
+.scene .shelf{position:absolute;right:0;top:12px;width:24%}
+.scene .mixer{position:absolute;left:-7%;bottom:calc(var(--counter) - 10px);width:36%}
+.actor{position:relative;z-index:1}
+.actor svg{width:100%;height:auto;position:relative}
+.actor::before{content:"";position:absolute;left:50%;bottom:2%;width:62%;height:7%;border-radius:50%;background:rgba(43,29,5,.2);transform:translateX(-50%)}
+.actor.nana{width:58%;margin-right:-4%}
+.actor.nana::before{left:55%;width:54%}
+.actor.loaf{width:36%;margin-bottom:1%}
+.actor.loaf::before{bottom:6%;width:84%}
+.bubble{position:relative;z-index:2;display:block;width:max-content;max-width:100%;margin:0 auto 20px;padding:11px 18px;background:var(--card);border:3px solid var(--ink);border-radius:20px;font-weight:800;font-size:1.05rem;line-height:1.25;text-align:center}
+.bubble::before,.bubble::after{content:"";position:absolute;left:50%;top:100%;border:solid transparent;border-width:13px 11px 0;transform:translateX(-50%);border-top-color:var(--ink)}
+.bubble::after{border-width:9px 7px 0;border-top-color:var(--card)}
+.nana svg{transform-origin:55% 96%;animation:shiver .22s ease-in-out .8s 10 alternate}
+@keyframes shiver{from{transform:rotate(-1.4deg)}to{transform:rotate(1.4deg)}}
+@media (max-width:860px){.hero{grid-template-columns:1fr;gap:20px}.hero .copy{padding-bottom:0}.scene{min-height:0;max-width:460px;width:100%;margin:0 auto}.scene .shelf{top:-6px}}
+@media (max-width:480px){.bubble{padding:8px 11px;font-size:.92rem;border-radius:16px}.actor.nana{width:60%}.actor.loaf{width:40%}.actor.loaf .bubble{white-space:nowrap;max-width:none;margin-left:50%;transform:translateX(-50%)}}
+</style>
 <main>
-<!--
-  LAUNCH: when the app is live, replace the status line and the first button below with
-  <a class="btn btn-dark" href="https://apps.apple.com/app/id6852608252">Get it on the App Store</a>
-  and add this inside <head>, so shared links go straight to the store:
-  <meta http-equiv="refresh" content="0; url=https://apps.apple.com/app/id6852608252">
--->
-<section class="block" style="max-width:760px">
-  <img src="images/bread-share.png" width="1200" height="630" alt="A nervous banana beside a smug loaf of banana bread. Eat me before I'm bread." style="display:block;width:100%;height:auto;border-radius:24px">
-  <h1 style="margin:32px 0 12px">Before I'm Bread</h1>
-  <p>Your bananas have a deadline. Say how many you have, and get one reminder a day until the bunch is gone. Miss a day, and that banana becomes banana bread.</p>
-  <p style="margin:12px 0 20px"><strong>Coming soon to the App Store</strong> for iPhone, iPad and Mac.</p>
-  <p class="nf-links"><a class="btn btn-dark" href="index.html#apps">See our other apps</a> <a class="btn" href="beforeimbread-support.html">How it works</a></p>
-</section>
+  <section class="tile wall hero" aria-labelledby="bb-h1">
+    <div class="copy">
+      <svg class="logo" viewBox="0 0 342 94" aria-hidden="true"><use href="#b-logo"/></svg>
+      <h1 id="bb-h1"><span class="sr">Before I'm Bread: </span>Your bananas have a&nbsp;deadline.</h1>
+      <p class="lede">Say how many bananas you have, and get one reminder a day until the bunch is gone. Miss a day, and that banana becomes banana bread.</p>
+      <div class="stores" id="get">
+        <!-- LAUNCH, step 2 of 2: replace the span below with this link:
+        <a class="store apple" href="https://apps.apple.com/app/id6852608252"><small>Download on the</small><b>App Store</b></a> -->
+        <span class="store soon"><small>Coming soon to the</small><b>App Store</b></span>
+      </div>
+      <p class="facts">Free with ads · One optional purchase · iPhone, iPad and Apple silicon Mac · iOS 17 or later</p>
+    </div>
+    <div class="scene" role="img" aria-label="A nervous banana on a kitchen counter says, Eat me before I become bread. Beside it, a smug loaf of banana bread in a chef's hat says, Take your time.">
+      <svg class="shelf" viewBox="0 0 100 100" aria-hidden="true"><use href="#b-shelf"/></svg>
+      <svg class="mixer" viewBox="0 0 100 100" aria-hidden="true"><use href="#b-mixer"/></svg>
+      <div class="actor nana"><span class="bubble">Eat me before<br>I become bread.</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b-nervous"/></svg></div>
+      <div class="actor loaf"><span class="bubble">Take your time.</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b-smug"/></svg></div>
+    </div>
+  </section>
+
+<style>
+.sec-h{font-family:"Lilita One",sans-serif;font-weight:400;font-size:clamp(1.7rem,3vw,2.4rem);margin-bottom:24px}
+.sec-sub{font-weight:700;font-size:1.05rem;margin:-12px 0 26px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px}
+.steps .n{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--green);color:#FFF;border:3px solid var(--ink);box-shadow:0 5px 0 var(--ink);font-family:"Lilita One",sans-serif;font-size:1.3rem;margin-bottom:20px}
+.steps h3{font-weight:800;font-size:1.22rem;margin-bottom:6px}
+.steps p{font-weight:600;font-size:1.02rem;line-height:1.55}
+</style>
+  <section class="tile" aria-labelledby="how-h">
+    <h2 class="sec-h" id="how-h">Eat one a day</h2>
+    <ol class="steps">
+      <li><span class="n" aria-hidden="true">1</span><h3>Count your bananas</h3><p>Pick how many you have, which days you'll eat them, and a time. We call it banana o'clock.</p></li>
+      <li><span class="n" aria-hidden="true">2</span><h3>Get one reminder a day</h3><p>Each banana has a name, a face, and a strong opinion about being eaten on time.</p></li>
+      <li><span class="n" aria-hidden="true">3</span><h3>Tap when you've eaten it</h3><p>One banana saved. Keep going until the bunch is gone.</p></li>
+    </ol>
+  </section>
+
+<style>
+.ripe{background-color:var(--sun);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='220' fill='%23EFBF31'%3E%3Cellipse cx='34' cy='40' rx='9' ry='6' transform='rotate(20 34 40)'/%3E%3Cellipse cx='150' cy='24' rx='5' ry='4'/%3E%3Cellipse cx='214' cy='92' rx='11' ry='7' transform='rotate(-30 214 92)'/%3E%3Cellipse cx='92' cy='118' rx='6' ry='4' transform='rotate(50 92 118)'/%3E%3Cellipse cx='26' cy='176' rx='5' ry='3.5'/%3E%3Cellipse cx='168' cy='184' rx='8' ry='5' transform='rotate(-12 168 184)'/%3E%3C/svg%3E")}
+.day{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.day li{background:var(--card);border:3px solid var(--ink);border-radius:24px;padding:20px 16px 22px;text-align:center}
+.day svg{display:block;width:min(100%,170px);height:auto;margin:0 auto 14px;overflow:visible}
+.day .when{display:inline-block;background:var(--ink);color:var(--card);border-radius:999px;padding:4px 13px;font-weight:800;font-size:.88rem;margin-bottom:16px}
+.day h3{font-family:"Lilita One",sans-serif;font-weight:400;font-size:1.3rem;margin-bottom:6px}
+.day p:not(.when){font-weight:700;font-size:.98rem;line-height:1.4;color:var(--mute);margin:0 auto}
+@media (max-width:940px){.day{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.day{gap:10px}.day li{padding:16px 8px 18px}.day .when{font-size:.82rem;padding:4px 10px}.day h3{font-size:1.08rem}}
+@media (max-width:340px){.day{grid-template-columns:1fr}}
+</style>
+  <section class="tile ripe" aria-labelledby="ripe-h">
+    <h2 class="sec-h" id="ripe-h">They get spotty while you wait</h2>
+    <p class="sec-sub">A day in the life of one banana, in the app and on your Home Screen widget.</p>
+    <ol class="day">
+      <li><p class="when">Banana o'clock</p><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b-cool"/></svg><h3>Ready</h3><p>"I peel ready."</p></li>
+      <li><p class="when">3 hours late</p><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b-spotty"/></svg><h3>Getting spotty</h3><p>Still good. Starting to worry.</p></li>
+      <li><p class="when">6 hours late</p><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b-sad"/></svg><h3>Almost bread</h3><p>"Tell my story."</p></li>
+      <li><p class="when">The next day</p><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b-bread"/></svg><h3>Bread</h3><p>Beloved snack. Now bread.</p></li>
+    </ol>
+  </section>
+
+<style>
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:860px){.duo{grid-template-columns:1fr}}
+.duo .tile{display:flex;flex-direction:column}
+.duo .tile>p{font-weight:600;font-size:1.05rem;line-height:1.55}
+.duo .sec-h{margin-bottom:12px}
+.green{background:var(--green);color:#FFF}
+.green .sec-h{color:var(--sun)}
+.pic{margin-top:auto;padding-top:30px}
+.kit{position:relative;overflow:hidden;height:380px;border:3px solid var(--ink);border-radius:24px}
+.kit::after{content:"";position:absolute;inset:auto 0 0;height:58px;background:linear-gradient(#5C9C77 0 2px,#F7F3E8 2px 26px,#2B1D05 26px 29px,#CFC6B0 29px 40px,#2B1D05 40px 43px,#E9E4D4 43px)}
+.kit svg{position:absolute;z-index:2;overflow:visible}
+.grave{position:absolute;z-index:1;left:50%;bottom:40px;transform:translateX(-50%);width:252px;height:312px;padding-top:30px;background:var(--card);border:3px solid var(--ink);border-bottom:0;border-radius:126px 126px 0 0;text-align:center;color:var(--ink);font-weight:700;font-size:.92rem;line-height:1.3}
+.grave .m{color:var(--mute)}
+.grave b{display:block;font-family:"Lilita One",sans-serif;font-weight:400;font-size:1.95rem;line-height:1.15;margin:2px 0}
+.grave svg{position:static;display:block;width:106px;height:106px;margin:4px auto 6px}
+.grave span{display:block}
+.grave .l{font-weight:800;font-size:1rem}
+.kit .crust{width:92px;height:92px;bottom:32px;left:calc(50% + 86px)}
+.kit .say{position:absolute;z-index:3;top:22px;left:50%;transform:translateX(-50%);color:var(--ink)}
+.kit .row{position:absolute;z-index:2;left:4%;right:4%;bottom:34px;display:flex;align-items:flex-end;justify-content:center}
+.kit .row svg{position:static;width:21%;height:auto;margin:0 -1.6%}
+.kit .row svg:last-child{width:19%;margin-left:1%}
+@media (max-width:480px){.kit .crust{left:auto;right:4px;width:76px;height:76px}.grave{width:236px;left:46%}.grave b{font-size:1.75rem}.grave .l{font-size:.92rem}.kit.finale{height:260px}.kit .row{left:1%;right:1%}.kit .row svg{width:24%;margin:0 -2.6%}.kit .row svg:last-child{width:22%}}
+.kit .slices{inset:0;width:100%;height:100%;z-index:1}
+</style>
+  <div class="duo">
+    <section class="tile green" aria-labelledby="miss-h">
+      <h2 class="sec-h" id="miss-h">Miss one and it becomes bread</h2>
+      <p>Each banana you miss gets a memorial card to share with friends. There's a real banana bread recipe in the app, too.</p>
+      <div class="pic"><div class="kit wall" role="img" aria-label="A memorial card from the app: In loving memory of Bananthony, Apr 12 to Apr 13. Beloved snack. Now bread. Survived by 3 bananas. A smug loaf stands beside it.">
+        <div class="grave"><span class="m">In loving memory of</span><b>Bananthony</b><span>Apr 12 to Apr 13</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b-bread"/></svg><span class="l">Beloved snack. Now bread.</span><span class="m">Survived by 3 bananas.</span></div>
+        <svg class="crust" viewBox="0 0 100 100" aria-hidden="true"><use href="#b-smug"/></svg>
+      </div></div>
+    </section>
+    <section class="tile green" aria-labelledby="save-h">
+      <h2 class="sec-h" id="save-h">Save the whole bunch</h2>
+      <p>Eat every one on time and the bananas go out happy. Crustopher, the loaf, gets nothing. He takes it personally.</p>
+      <div class="pic"><div class="kit finale wall" role="img" aria-label="Five smiling banana peels under falling banana slices say, We were delicious. A sulking loaf of banana bread stands beside them.">
+        <svg class="slices" viewBox="0 0 100 60" preserveAspectRatio="xMidYMin slice"><g fill="#FFE99A" stroke="#2B1D05" stroke-width=".5"><circle cx="9" cy="9" r="1.7"/><circle cx="17" cy="24" r="1.7"/><circle cx="25" cy="13" r="1.7"/><circle cx="31" cy="28" r="1.7"/><circle cx="44" cy="25" r="1.7"/><circle cx="57" cy="29" r="1.7"/><circle cx="68" cy="22" r="1.7"/><circle cx="75" cy="10" r="1.7"/><circle cx="83" cy="25" r="1.7"/><circle cx="91" cy="12" r="1.7"/><circle cx="8" cy="33" r="1.7"/><circle cx="93" cy="31" r="1.7"/></g></svg>
+        <span class="bubble say">We were delicious.</span>
+        <div class="row"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b-peel"/></svg><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b-peel"/></svg><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b-peel"/></svg><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b-peel"/></svg><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b-peel"/></svg><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b-sulky"/></svg></div>
+      </div></div>
+    </section>
+  </div>
+
+<style>
+.cast{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px 8px}
+.cast li{text-align:center}
+.cast svg{display:block;width:min(100%,140px);height:auto;margin:0 auto 10px;overflow:visible}
+.cast h3{font-family:"Lilita One",sans-serif;font-weight:400;font-size:clamp(1rem,1.5vw,1.2rem)}
+.cast p{font-weight:700;font-size:.95rem;line-height:1.35;color:var(--mute);margin:4px auto 0}
+@media (max-width:940px){.cast{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:480px){.cast{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+  <section class="tile" aria-labelledby="cast-h">
+    <h2 class="sec-h" id="cast-h">Meet the bunch</h2>
+    <ul class="cast">
+      <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b-happy"/></svg><h3>Peelix</h3><p>Hi, I'm Peelix.</p></li>
+      <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b-cool"/></svg><h3>Bananthony</h3><p>Charmed.</p></li>
+      <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b-wink"/></svg><h3>Nanners</h3><p>Eat me.</p></li>
+      <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b-sleepy"/></svg><h3>Splitney</h3><p>Up tomorrow.</p></li>
+      <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b-wow"/></svg><h3>Peelanie</h3><p>Up Friday.</p></li>
+      <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#b-smug"/></svg><h3>Crustopher</h3><p>No rush. Really.</p></li>
+    </ul>
+  </section>
+
+<style>
+.terms{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.terms ul.more-list{margin:0 0 34px;padding-left:1.15em;font-weight:600;font-size:1.05rem}
+.more-list li{margin:7px 0}
+.terms p{font-weight:600;font-size:1.05rem;margin-bottom:12px}
+.help{background:var(--card);border:3px solid var(--ink);border-radius:24px;padding:24px}
+.help h3{font-family:"Lilita One",sans-serif;font-weight:400;font-size:1.25rem;margin-bottom:10px}
+.help ul{list-style:none;margin:0;padding:0}
+.help li{border-top:2px solid #8A6E2A}
+.help li:first-child{border-top:0}
+.help a{display:flex;justify-content:space-between;align-items:center;min-height:50px;font-weight:800;text-decoration:none}
+.help a:hover{color:var(--green);text-decoration:underline}
+.help a:focus-visible{outline-color:var(--ink)}
+.help .addr{font-size:.95rem;color:var(--mute);margin:10px 0 0}
+@media (max-width:760px){.terms{grid-template-columns:1fr}}
+.sun{background:var(--sun)}
+</style>
+  <section class="tile sun terms" aria-labelledby="extra-h">
+    <div>
+      <h2 class="sec-h" id="extra-h">Also on the counter</h2>
+      <ul class="more-list">
+        <li>A Home Screen widget that ripens along with today's banana</li>
+        <li>Your plan and totals can sync between your devices through iCloud</li>
+        <li>Ate two in one day? Count the extra and finish the bunch sooner</li>
+        <li>Monthly and yearly totals, for bragging</li>
+      </ul>
+      <h2 class="sec-h">Free to eat</h2>
+      <p>Before I'm Bread is free, with a small banner ad on the main screen. One optional purchase, <strong>Remove ads</strong>, takes it away. The bananas are not included.</p>
+    </div>
+    <div class="help">
+      <h3>Help and details</h3>
+      <ul>
+        <li><a href="beforeimbread-support.html">Support <span aria-hidden="true">→</span></a></li>
+        <li><a href="beforeimbread-privacy.html">Privacy <span aria-hidden="true">→</span></a></li>
+        <li><a href="mailto:hello@secondpass.me">Email us <span aria-hidden="true">→</span></a></li>
+      </ul>
+      <p class="addr">hello@secondpass.me</p>
+    </div>
+  </section>
+
+<style>
+.more{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;background:var(--tile);color:var(--text);font-family:"Manrope",sans-serif}
+.more a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--cream);color:#121212;font-family:"Syne",sans-serif;font-weight:700;text-decoration:none}
+.more a:hover{background:var(--sp-pink)}
+footer.site{max-width:var(--max);margin:40px auto 0;padding:32px var(--margin) 48px;color:var(--text-3);font-size:.92rem;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer.site a{color:var(--text-3);text-decoration-color:transparent;padding:4px 0;display:inline-block}
+footer.site a:hover{color:var(--sp-pink)}
+footer.site .legal{display:flex;gap:20px;flex-wrap:wrap}
+</style>
+  <section class="tile more" aria-label="More from Second Pass">
+    <p>Before I'm Bread is one of the worlds from Second Pass, a small studio in Miami.</p>
+    <a href="index.html#apps">See all our apps</a>
+  </section>
 </main>
 
 <footer class="site">
-  <div class="wrap">
-    <div>Second Pass LLC · Miami, FL<br><a href="mailto:hello@secondpass.me">hello@secondpass.me</a></div>
-    <div class="legal-links">
-      <a href="privacy-policy.html">Privacy Policy</a>
-      <a href="terms-of-service.html">Terms of Service</a>
-    </div>
+  <div>Second Pass LLC · Miami, FL<br><a href="mailto:hello@secondpass.me">hello@secondpass.me</a></div>
+  <div class="legal">
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <a href="terms-of-service.html">Terms of Service</a>
   </div>
 </footer>
 
