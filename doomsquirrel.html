@@ -15,7 +15,7 @@
 <link rel="canonical" href="doomsquirrel.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Manrope:wght@400;600;700;800&family=Nunito:wght@600;800&family=Bungee&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Manrope:wght@400;600;700;800&family=Nunito:wght@600;800&family=Bungee&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MobileApplication","name":"DoomSquirrel","operatingSystem":"iOS 16.4 or later","applicationCategory":"GameApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Second Pass LLC","url":"https://secondpass.me/"},"url":"https://secondpass.me/doomsquirrel.html","installUrl":"https://apps.apple.com/app/id6830947464"}
 </script>
@@ -41,20 +41,30 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--sp-pink);outline-o
 
 <style>
 header.site{max-width:var(--max);margin:0 auto;padding:26px var(--margin);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-.wordmark{font-family:"Syne",sans-serif;font-weight:800;font-size:1.35rem;letter-spacing:-0.02em;color:#FFF;text-decoration:none;display:flex;align-items:center;gap:10px}
+.wordmark{font-family:"Bricolage Grotesque","Manrope",sans-serif;font-weight:800;font-size:1.35rem;letter-spacing:-0.02em;color:#FFF;text-decoration:none;display:flex;align-items:center;gap:10px}
 .wordmark svg{width:30px;height:30px;overflow:visible}
 nav.site-nav{display:flex;flex-wrap:wrap;align-items:center;gap:26px}
 nav.site-nav a{font-size:.95rem;font-weight:600;text-decoration:none;padding:10px 0}
 nav.site-nav a:hover{color:var(--sp-pink)}
 nav.site-nav a.nav-cta{color:var(--bg);background:var(--cream);border-radius:999px;padding:11px 20px}
 nav.site-nav a.nav-cta:hover{background:var(--sp-pink)}
+/* phone header: one row */
+@media (max-width:560px){
+  header.site{gap:10px;padding-block:16px}
+  .wordmark{font-size:1.15rem;gap:7px}
+  .wordmark svg{width:24px;height:24px}
+  nav.site-nav{gap:14px}
+  nav.site-nav a.nav-cta{padding:10px 15px}
+  nav.site-nav .nav-apps{display:none}
+}
+@media (max-width:380px){header.site{gap:6px}nav.site-nav{gap:10px}.wordmark{font-size:1.05rem}nav.site-nav a{font-size:.875rem}nav.site-nav a.nav-cta{padding:10px 12px}}
 </style>
 <header class="site">
   <a class="wordmark" href="index.html"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 30 L88 30" fill="none" stroke="#FF4FA3" stroke-width="11" stroke-linecap="round"/><path d="M25 82 L50 54 L75 82" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Second Pass</span></a>
   <nav class="site-nav" aria-label="Main">
-    <a href="index.html#apps">Apps</a>
+    <a class="nav-apps" href="index.html#apps">Apps</a>
     <a href="about.html">About</a>
-    <a class="nav-cta" href="tensardines.html">Get Ten Sardines</a>
+    <a class="nav-cta" href="https://apps.apple.com/app/id6830947464">Get the app</a>
   </nav>
 </header>
 
@@ -71,9 +81,9 @@ main{max-width:var(--max);margin:0 auto;padding:0 var(--margin);display:flex;fle
 .store{display:inline-flex;flex-direction:column;justify-content:center;min-height:56px;padding:8px 22px;border-radius:14px;text-decoration:none;line-height:1.15}
 .store small{font-size:.75rem;font-weight:700}
 .store b{font-size:1.15rem;font-weight:800}
-.store.apple{background:var(--navy);color:#FFF;box-shadow:0 4px 0 var(--hot)}
-.store.apple:hover{transform:translateY(1px);box-shadow:0 3px 0 var(--hot)}
-.store.apple:focus-visible{outline-color:var(--navy)}
+.badge{display:inline-block;line-height:0;border-radius:9px}
+.badge img{display:block;width:168px;height:56px}
+.badge:focus-visible{outline-color:var(--navy)}
 .store.soon{border:2px dashed var(--navy);color:var(--navy);background:rgba(255,255,255,.5)}
 .facts{margin-top:18px;font-weight:700;font-size:.92rem;color:var(--navy)}
 .art{position:relative;display:flex;justify-content:center;align-items:center;min-height:380px}
@@ -92,7 +102,7 @@ main{max-width:var(--max);margin:0 auto;padding:0 var(--margin);display:flex;fle
       <p class="sub">Memorize. Scroll. Spot. Tap!</p>
       <p class="lede">Can your thumb keep up? Memorize a picture, race down the feed, and tap the match before time runs out.</p>
       <div class="stores" id="get">
-        <a class="store apple" href="https://apps.apple.com/app/id6830947464"><small>Download on the</small><b>App Store</b></a>
+        <a class="badge" href="https://apps.apple.com/app/id6830947464"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="168" height="56"></a>
         <!-- When Android ships: make this an <a> to the Play listing and drop "soon" -->
         <span class="store soon" role="note"><small>Coming soon to</small><b>Google Play</b></span>
       </div>
@@ -256,7 +266,7 @@ main{max-width:var(--max);margin:0 auto;padding:0 var(--margin);display:flex;fle
 @media (max-width:760px){.terms{grid-template-columns:1fr}}
 .more{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;background:var(--tile);color:var(--text)}
 .more p{color:var(--text)}
-.more a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--cream);color:#121212;font-family:"Syne",sans-serif;font-weight:700;text-decoration:none}
+.more a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--cream);color:#121212;font-family:"Bricolage Grotesque","Manrope",sans-serif;font-weight:700;text-decoration:none}
 .more a:hover{background:var(--sp-pink)}
 footer.site{max-width:var(--max);margin:40px auto 0;padding:32px var(--margin) 48px;color:var(--text-3);font-size:.92rem;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 footer.site a{color:var(--text-3);text-decoration-color:transparent;padding:4px 0;display:inline-block}
