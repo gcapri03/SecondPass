@@ -167,6 +167,55 @@ main{max-width:var(--max);margin:0 auto;padding:0 var(--margin);display:flex;fle
   </section>
 
 <style>
+.peek{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.peek svg{display:block;width:100%;height:auto;border-radius:20px;margin-bottom:16px}
+.peek h3{font-family:"Inter",sans-serif;font-weight:600;font-size:1.15rem;margin-bottom:4px;color:var(--ink)}
+.peek p{font-family:"Inter",sans-serif;font-size:.98rem;color:var(--soft)}
+@media (max-width:760px){.peek{grid-template-columns:1fr;gap:28px}.peek svg{max-width:420px}}
+</style>
+  <!-- Illustrations, not screenshots: they show the idea of each game, so app updates don't date them -->
+  <section class="tile" aria-labelledby="peek-h">
+    <h2 class="sec-h" id="peek-h">A taste of the tin</h2>
+    <ul class="peek">
+      <li>
+        <svg viewBox="0 0 320 280" role="img" aria-label="Odd Fish Out: a school of fish swimming left, with the one fish swimming right circled.">
+          <rect width="320" height="280" fill="#8CB8C9"/>
+          <rect x="50" y="26" width="220" height="300" rx="32" fill="#121212"/>
+          <rect x="59" y="35" width="202" height="300" rx="24" fill="#F7F4EE"/>
+          <rect x="73.0" y="56" width="14" height="5" rx="2.5" fill="#3D566E"/><rect x="90.6" y="56" width="14" height="5" rx="2.5" fill="#DAD3C6"/><rect x="108.2" y="56" width="14" height="5" rx="2.5" fill="#DAD3C6"/><rect x="125.8" y="56" width="14" height="5" rx="2.5" fill="#DAD3C6"/><rect x="143.4" y="56" width="14" height="5" rx="2.5" fill="#DAD3C6"/><rect x="161.0" y="56" width="14" height="5" rx="2.5" fill="#DAD3C6"/><rect x="178.6" y="56" width="14" height="5" rx="2.5" fill="#DAD3C6"/><rect x="196.2" y="56" width="14" height="5" rx="2.5" fill="#DAD3C6"/><rect x="213.8" y="56" width="14" height="5" rx="2.5" fill="#DAD3C6"/><rect x="231.4" y="56" width="14" height="5" rx="2.5" fill="#DAD3C6"/>
+          <defs><g id="pf"><path d="M1 9C6 1 20 0 29 7L38 2 36 9 38 16 29 11C20 18 6 17 1 9Z" fill="#A9B9C9"/><path d="M1 9C6 1 20 0 29 7L34.5 5.2 35.5 9Z" fill="#3D566E"/><circle cx="8" cy="7" r="1.5" fill="#F7F4EE"/></g></defs>
+          <path d="M59 76H261V280H59Z" fill="#D5E6EC"/>
+          <use href="#pf" transform="translate(73 93) scale(.84)"/><use href="#pf" transform="translate(119 93) scale(.84)"/><use href="#pf" transform="translate(165 93) scale(.84)"/><use href="#pf" transform="translate(211 93) scale(.84)"/><use href="#pf" transform="translate(77 131) scale(.84)"/><use href="#pf" transform="translate(123 131) scale(.84)"/><use href="#pf" transform="translate(169 131) scale(.84)"/><use href="#pf" transform="translate(215 131) scale(.84)"/><use href="#pf" transform="translate(73 169) scale(.84)"/><use href="#pf" transform="translate(119 169) scale(.84)"/><ellipse cx="181" cy="176.6" rx="22" ry="17" fill="#FFFFFF" stroke="#B53B27" stroke-width="3.5"/><use href="#pf" transform="translate(197 169) scale(-.84 .84)"/><use href="#pf" transform="translate(211 169) scale(.84)"/><use href="#pf" transform="translate(77 207) scale(.84)"/><use href="#pf" transform="translate(123 207) scale(.84)"/><use href="#pf" transform="translate(169 207) scale(.84)"/><use href="#pf" transform="translate(215 207) scale(.84)"/><use href="#pf" transform="translate(73 245) scale(.84)"/><use href="#pf" transform="translate(119 245) scale(.84)"/><use href="#pf" transform="translate(165 245) scale(.84)"/><use href="#pf" transform="translate(211 245) scale(.84)"/>
+        </svg>
+        <h3>Odd Fish Out</h3>
+        <p>Spot the one going its own way.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 320 280" role="img" aria-label="Tower Shift: three pegs with stacked rings, and the smallest ring moving across to the goal peg.">
+          <rect width="320" height="280" fill="#D9A066"/>
+          <rect x="50" y="26" width="220" height="300" rx="32" fill="#121212"/>
+          <rect x="59" y="35" width="202" height="300" rx="24" fill="#F7F4EE"/>
+          <rect x="73.0" y="56" width="14" height="5" rx="2.5" fill="#3D566E"/><rect x="90.6" y="56" width="14" height="5" rx="2.5" fill="#3D566E"/><rect x="108.2" y="56" width="14" height="5" rx="2.5" fill="#3D566E"/><rect x="125.8" y="56" width="14" height="5" rx="2.5" fill="#3D566E"/><rect x="143.4" y="56" width="14" height="5" rx="2.5" fill="#DAD3C6"/><rect x="161.0" y="56" width="14" height="5" rx="2.5" fill="#DAD3C6"/><rect x="178.6" y="56" width="14" height="5" rx="2.5" fill="#DAD3C6"/><rect x="196.2" y="56" width="14" height="5" rx="2.5" fill="#DAD3C6"/><rect x="213.8" y="56" width="14" height="5" rx="2.5" fill="#DAD3C6"/><rect x="231.4" y="56" width="14" height="5" rx="2.5" fill="#DAD3C6"/>
+          <path d="M59 76H261V280H59Z" fill="#F6E4CD"/><rect x="93.5" y="152" width="7" height="92" rx="3.5" fill="#8A5A2B"/><rect x="156.5" y="152" width="7" height="92" rx="3.5" fill="#8A5A2B"/><rect x="219.5" y="152" width="7" height="92" rx="3.5" fill="#8A5A2B"/><rect x="68" y="240" width="184" height="12" rx="6" fill="#5B3E1F"/><rect x="69" y="221" width="56" height="19" rx="9.5" fill="#3D566E" stroke="#121212" stroke-width="2.5"/><rect x="75" y="201" width="44" height="19" rx="9.5" fill="#C9A24A" stroke="#121212" stroke-width="2.5"/><path d="M97 143C99 98 212 86 222 113" fill="none" stroke="#121212" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 7"/><rect x="207" y="122" width="32" height="19" rx="9.5" fill="#B53B27" stroke="#121212" stroke-width="2.5"/><path d="M223 268l7-9h-14z" fill="#B53B27"/>
+        </svg>
+        <h3>Tower Shift</h3>
+        <p>Think a few moves ahead.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 320 280" role="img" aria-label="Fold and Fit: a board of colored tiles with an L-shaped gap, and an L-shaped piece being turned to fill it.">
+          <rect width="320" height="280" fill="#B6A3D6"/>
+          <rect x="50" y="26" width="220" height="300" rx="32" fill="#121212"/>
+          <rect x="59" y="35" width="202" height="300" rx="24" fill="#F7F4EE"/>
+          <rect x="73.0" y="56" width="14" height="5" rx="2.5" fill="#3D566E"/><rect x="90.6" y="56" width="14" height="5" rx="2.5" fill="#3D566E"/><rect x="108.2" y="56" width="14" height="5" rx="2.5" fill="#3D566E"/><rect x="125.8" y="56" width="14" height="5" rx="2.5" fill="#3D566E"/><rect x="143.4" y="56" width="14" height="5" rx="2.5" fill="#3D566E"/><rect x="161.0" y="56" width="14" height="5" rx="2.5" fill="#3D566E"/><rect x="178.6" y="56" width="14" height="5" rx="2.5" fill="#3D566E"/><rect x="196.2" y="56" width="14" height="5" rx="2.5" fill="#DAD3C6"/><rect x="213.8" y="56" width="14" height="5" rx="2.5" fill="#DAD3C6"/><rect x="231.4" y="56" width="14" height="5" rx="2.5" fill="#DAD3C6"/>
+          <path d="M59 76H261V280H59Z" fill="#ECE6F5"/><rect x="89" y="88" width="142" height="116" rx="12" fill="#121212"/><rect x="96" y="95" width="24" height="24" rx="5" fill="#8CB8C9"/><rect x="122" y="95" width="24" height="24" rx="5" fill="#8CB8C9"/><rect x="148" y="95" width="24" height="24" rx="5" fill="#E6B85C"/><rect x="174" y="95" width="24" height="24" rx="5" fill="#A7C29A"/><rect x="200" y="95" width="24" height="24" rx="5" fill="#A7C29A"/><rect x="96" y="121" width="24" height="24" rx="5" fill="#8CB8C9"/><rect x="122" y="121" width="24" height="24" rx="5" fill="#F7F4EE"/><rect x="148" y="121" width="24" height="24" rx="5" fill="#F7F4EE"/><rect x="174" y="121" width="24" height="24" rx="5" fill="#F7F4EE"/><rect x="200" y="121" width="24" height="24" rx="5" fill="#A7C29A"/><rect x="96" y="147" width="24" height="24" rx="5" fill="#E89B7B"/><rect x="122" y="147" width="24" height="24" rx="5" fill="#E89B7B"/><rect x="148" y="147" width="24" height="24" rx="5" fill="#9AA8D8"/><rect x="174" y="147" width="24" height="24" rx="5" fill="#F7F4EE"/><rect x="200" y="147" width="24" height="24" rx="5" fill="#A7C29A"/><rect x="96" y="173" width="24" height="24" rx="5" fill="#E89B7B"/><rect x="122" y="173" width="24" height="24" rx="5" fill="#9AA8D8"/><rect x="148" y="173" width="24" height="24" rx="5" fill="#9AA8D8"/><rect x="174" y="173" width="24" height="24" rx="5" fill="#E6B85C"/><rect x="200" y="173" width="24" height="24" rx="5" fill="#E6B85C"/><g transform="rotate(-9 150 238)"><rect x="112" y="217" width="24" height="24" rx="5" fill="#B6A3D6" stroke="#121212" stroke-width="2.5"/><rect x="138" y="217" width="24" height="24" rx="5" fill="#B6A3D6" stroke="#121212" stroke-width="2.5"/><rect x="164" y="217" width="24" height="24" rx="5" fill="#B6A3D6" stroke="#121212" stroke-width="2.5"/><rect x="112" y="243" width="24" height="24" rx="5" fill="#B6A3D6" stroke="#121212" stroke-width="2.5"/></g><path d="M204 250C222 246 230 232 226 216" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round"/><path d="M219 221L225.5 213.5 233 220" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <h3>Fold &amp; Fit</h3>
+        <p>Turn it until it clicks.</p>
+      </li>
+    </ul>
+  </section>
+
+<style>
 .games{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
 @media (min-width:560px) and (max-width:1039px){.games{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .games li{background:var(--card);border-radius:16px;padding:18px;box-shadow:0 0 0 1px var(--rule);display:flex;gap:14px;align-items:flex-start}
