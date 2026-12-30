@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>DoomSquirrel | Second Pass</title>
-<meta name="description" content="DoomSquirrel: memorize a picture, race down the feed, and tap the match before time runs out. Free on iPhone and iPad.">
+<meta name="description" content="DoomSquirrel: memorize a picture, race down the feed, and tap the match before time runs out. Free on iPhone, iPad and Android.">
 <meta property="og:title" content="DoomSquirrel | Memorize. Scroll. Spot. Tap!">
 <meta property="og:description" content="Turn your scrolling habit into a lightning-quick game. Challenge friends to the exact same feed.">
 <meta name="apple-itunes-app" content="app-id=6830947464">
@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Manrope:wght@400;600;700;800&family=Nunito:wght@600;800&family=Bungee&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"MobileApplication","name":"DoomSquirrel","operatingSystem":"iOS 16.4 or later","applicationCategory":"GameApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Second Pass LLC","url":"https://secondpass.me/"},"url":"https://secondpass.me/doomsquirrel.html","installUrl":"https://apps.apple.com/app/id6830947464"}
+{"@context":"https://schema.org","@type":"MobileApplication","name":"DoomSquirrel","operatingSystem":"iOS 16.4 or later, Android","applicationCategory":"GameApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Second Pass LLC","url":"https://secondpass.me/"},"url":"https://secondpass.me/doomsquirrel.html","installUrl":["https://apps.apple.com/app/id6830947464","https://play.google.com/store/apps/details?id=com.scrollingreflexes.app"]}
 </script>
 <style>
 /* VOICE: loud, quick, playful: the game's arcade energy inside the calm studio frame
@@ -64,7 +64,7 @@ nav.site-nav a.nav-cta:hover{background:var(--sp-pink)}
   <nav class="site-nav" aria-label="Main">
     <a class="nav-apps" href="index.html#apps">Apps</a>
     <a href="about.html">About</a>
-    <a class="nav-cta" href="https://apps.apple.com/app/id6830947464">Get the app</a>
+    <a class="nav-cta" href="#get">Get the app</a>
   </nav>
 </header>
 
@@ -83,6 +83,9 @@ main{max-width:var(--max);margin:0 auto;padding:0 var(--margin);display:flex;fle
 .store b{font-size:1.15rem;font-weight:800}
 .badge{display:inline-block;line-height:0;border-radius:9px}
 .badge img{display:block;width:168px;height:56px}
+/* Google's official badge: the file has built-in clear space, cropped so it matches Apple's 56px height */
+.badge-play { width: 188px; height: 56px; overflow: hidden; }
+.badge-play img { width: 216px; max-width: none; height: 84px; margin: -14px; }
 .badge:focus-visible{outline-color:var(--navy)}
 .store.soon{border:2px dashed var(--navy);color:var(--navy);background:rgba(255,255,255,.5)}
 .facts{margin-top:18px;font-weight:700;font-size:.92rem;color:var(--navy)}
@@ -97,16 +100,15 @@ main{max-width:var(--max);margin:0 auto;padding:0 var(--margin);display:flex;fle
 <main>
   <section class="tile sun hero" aria-labelledby="ds-h1">
     <div>
-      <p class="kicker">Game · iPhone &amp; iPad</p>
+      <p class="kicker">Game · iPhone, iPad &amp; Android</p>
       <h1 id="ds-h1">Doom<br>Squirrel</h1>
       <p class="sub">Memorize. Scroll. Spot. Tap!</p>
       <p class="lede">Can your thumb keep up? Memorize a picture, race down the feed, and tap the match before time runs out.</p>
       <div class="stores" id="get">
         <a class="badge" href="https://apps.apple.com/app/id6830947464"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="168" height="56"></a>
-        <!-- When Android ships: make this an <a> to the Play listing and drop "soon" -->
-        <span class="store soon" role="note"><small>Coming soon to</small><b>Google Play</b></span>
+        <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.scrollingreflexes.app"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="216" height="84"></a>
       </div>
-      <p class="facts">Free with ads · Optional picture packs · iPhone and iPad · iOS 16.4 or later · Ages 4+</p>
+      <p class="facts">Free with ads · Optional picture packs · iPhone and iPad (iOS 16.4 or later) and Android · Ages 4+</p>
     </div>
     <div class="art">
       <img src="images/doomsquirrel-icon.png" alt="DoomSquirrel app icon: a cheerful grey squirrel holding an acorn" width="220" height="220">

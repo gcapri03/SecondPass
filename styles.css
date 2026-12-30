@@ -587,6 +587,10 @@ h1, h2, h3 { letter-spacing: -0.02em; }
 /* Apple's official badge */
 .badge { display: inline-block; line-height: 0; border-radius: 9px; }
 .badge img { display: block; width: 168px; height: 56px; }
+/* Google's official badge: the file has built-in clear space, cropped so it matches Apple's 56px height */
+.badge-play { width: 188px; height: 56px; overflow: hidden; }
+.badge-play img { width: 216px; max-width: none; height: 84px; margin: -14px; }
+.badges { display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* header */
 nav.site-nav a.nav-narrow { display: none; }
